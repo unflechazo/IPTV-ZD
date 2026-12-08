@@ -182,6 +182,48 @@
   <programme channel="美亚电影台国语" start="20261210223500 +0800" stop="20261211001500 +0800">
     <title lang="zh">洗黑錢(護)</title>
     </programme>
+  <programme channel="美亚电影台国语" start="20261211001500 +0800" stop="20261211020500 +0800">
+    <title lang="zh">販母案考(護)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211020500 +0800" stop="20261211040000 +0800">
+    <title lang="zh">綫人(輔12)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211040000 +0800" stop="20261211055500 +0800">
+    <title lang="zh">G4特工(輔15)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211055500 +0800" stop="20261211073500 +0800">
+    <title lang="zh">新戀愛世紀(普)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211073500 +0800" stop="20261211091500 +0800">
+    <title lang="zh">師妹出馬(普)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211091500 +0800" stop="20261211105000 +0800">
+    <title lang="zh">癲佬正傳(護)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211105000 +0800" stop="20261211123500 +0800">
+    <title lang="zh">奇門遁甲(普)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211123500 +0800" stop="20261211132500 +0800">
+    <title lang="zh">衞國先鋒(9)(護)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211132500 +0800" stop="20261211153500 +0800">
+    <title lang="zh">掃毒3：人在天涯(護)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211153500 +0800" stop="20261211171500 +0800">
+    <title lang="zh">笑拳怪招(普)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211171500 +0800" stop="20261211185000 +0800">
+    <title lang="zh">陰陽錯(普)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211185000 +0800" stop="20261211204500 +0800">
+    <title lang="zh">報告班長7報告班長(護)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211204500 +0800" stop="20261211225000 +0800">
+    <title lang="zh">英雄本色III(護)</title>
+    </programme>
+  <programme channel="美亚电影台国语" start="20261211225000 +0800" stop="20261212003500 +0800">
+    <title lang="zh">寒戰(輔12)</title>
+    </programme>
   <programme channel="动物星球" start="20261208000000 +0800" stop="20261208010000 +0800">
     <title lang="zh">野地刺客第2季:1</title>
     </programme>
@@ -403,6 +445,78 @@
     </programme>
   <programme channel="动物星球" start="20261210230000 +0800" stop="20261211000000 +0800">
     <title lang="zh">鱷魚拍檔這一家第3季:3</title>
+    </programme>
+  <programme channel="动物星球" start="20261211000000 +0800" stop="20261211010000 +0800">
+    <title lang="zh">野地刺客第2季:4</title>
+    </programme>
+  <programme channel="动物星球" start="20261211010000 +0800" stop="20261211020000 +0800">
+    <title lang="zh">大象王國</title>
+    </programme>
+  <programme channel="动物星球" start="20261211020000 +0800" stop="20261211030000 +0800">
+    <title lang="zh">野地盛夏:1</title>
+    </programme>
+  <programme channel="动物星球" start="20261211030000 +0800" stop="20261211040000 +0800">
+    <title lang="zh">喬治亞水族館第2季:1</title>
+    </programme>
+  <programme channel="动物星球" start="20261211040000 +0800" stop="20261211050000 +0800">
+    <title lang="zh">寵物好宅:8</title>
+    </programme>
+  <programme channel="动物星球" start="20261211050000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">路易斯安納保育戰第2季:10</title>
+    </programme>
+  <programme channel="动物星球" start="20261211060000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">野地刺客第2季:4</title>
+    </programme>
+  <programme channel="动物星球" start="20261211070000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">野地盛夏:1</title>
+    </programme>
+  <programme channel="动物星球" start="20261211080000 +0800" stop="20261211090000 +0800">
+    <title lang="zh">鱷魚拍檔這一家第3季:3</title>
+    </programme>
+  <programme channel="动物星球" start="20261211090000 +0800" stop="20261211100000 +0800">
+    <title lang="zh">寵物好宅:9</title>
+    </programme>
+  <programme channel="动物星球" start="20261211100000 +0800" stop="20261211110000 +0800">
+    <title lang="zh">路易斯安納保育戰第2季:11</title>
+    </programme>
+  <programme channel="动物星球" start="20261211110000 +0800" stop="20261211120000 +0800">
+    <title lang="zh">大象王國</title>
+    </programme>
+  <programme channel="动物星球" start="20261211120000 +0800" stop="20261211130000 +0800">
+    <title lang="zh">鱷魚拍檔這一家第3季:4</title>
+    </programme>
+  <programme channel="动物星球" start="20261211130000 +0800" stop="20261211140000 +0800">
+    <title lang="zh">野地刺客第2季:5</title>
+    </programme>
+  <programme channel="动物星球" start="20261211140000 +0800" stop="20261211150000 +0800">
+    <title lang="zh">喬治亞水族館第2季:1</title>
+    </programme>
+  <programme channel="动物星球" start="20261211150000 +0800" stop="20261211160000 +0800">
+    <title lang="zh">路易斯安納保育戰第2季:11</title>
+    </programme>
+  <programme channel="动物星球" start="20261211160000 +0800" stop="20261211170000 +0800">
+    <title lang="zh">寵物好宅:9</title>
+    </programme>
+  <programme channel="动物星球" start="20261211170000 +0800" stop="20261211180000 +0800">
+    <title lang="zh">野地盛夏:1</title>
+    </programme>
+  <programme channel="动物星球" start="20261211180000 +0800" stop="20261211190000 +0800">
+    <title lang="zh">鱷魚拍檔這一家第3季:4</title>
+    </programme>
+  <programme channel="动物星球" start="20261211190000 +0800" stop="20261211200000 +0800">
+    <title lang="zh">野地刺客第2季:5</title>
+    </programme>
+  <programme channel="动物星球" start="20261211200000 +0800" stop="20261211210000 +0800">
+    <title lang="zh">河中巨怪-謎樣水域:1</title>
+    </programme>
+  <programme channel="动物星球" start="20261211210000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">動物求生之道:2</title>
+    </programme>
+  <programme channel="动物星球" start="20261211220000 +0800" stop="20261211230000 +0800">
+    <title lang="zh">滅絕動物大追蹤:8</title>
+    </programme>
+  <programme channel="动物星球" start="20261211230000 +0800" stop="20261212000000 +0800">
+    <title lang="zh">鱷魚拍檔這一家第3季:4</title>
     </programme>
   <programme channel="民视" start="20261208013000 +0800" stop="20261208020000 +0800">
     <title lang="zh">元氣加油站【普】(E3112)</title>
@@ -1748,6 +1862,66 @@
   <programme channel="三立戏剧" start="20261210234500 +0800" stop="20261211000000 +0800">
     <title lang="zh">上山下海過一夜(32)(普)</title>
     </programme>
+  <programme channel="三立戏剧" start="20261211000000 +0800" stop="20261211004500 +0800">
+    <title lang="zh">上山下海過一夜(32)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211004500 +0800" stop="20261211030000 +0800">
+    <title lang="zh">針線緣(88)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211030000 +0800" stop="20261211033000 +0800">
+    <title lang="zh">新戲說台灣(5542)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211033000 +0800" stop="20261211043000 +0800">
+    <title lang="zh">型男大主廚(3483)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211043000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">一家團圓(147)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211070000 +0800" stop="20261211073000 +0800">
+    <title lang="zh">新美食鳳味(1208)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211073000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">新美食鳳味(1209)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211080000 +0800" stop="20261211101500 +0800">
+    <title lang="zh">針線緣(88)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211101500 +0800" stop="20261211111500 +0800">
+    <title lang="zh">型男大主廚(3483)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211111500 +0800" stop="20261211114500 +0800">
+    <title lang="zh">新戲說台灣(5542)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211114500 +0800" stop="20261211124500 +0800">
+    <title lang="zh">上山下海過一夜(32)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211124500 +0800" stop="20261211134500 +0800">
+    <title lang="zh">型男大主廚(3484)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211134500 +0800" stop="20261211141500 +0800">
+    <title lang="zh">新美食鳳味(1209)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211141500 +0800" stop="20261211144500 +0800">
+    <title lang="zh">新美食鳳味(1210)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211144500 +0800" stop="20261211170000 +0800">
+    <title lang="zh">針線緣(88)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211170000 +0800" stop="20261211193000 +0800">
+    <title lang="zh">一家團圓(148)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211193000 +0800" stop="20261211200000 +0800">
+    <title lang="zh">新戲說台灣(5543)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211200000 +0800" stop="20261211210000 +0800">
+    <title lang="zh">愛玩客之老外看台灣(340)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211210000 +0800" stop="20261211233000 +0800">
+    <title lang="zh">針線緣(89)(普)</title>
+    </programme>
+  <programme channel="三立戏剧" start="20261211233000 +0800" stop="20261212000000 +0800">
+    <title lang="zh">新戲說台灣(5543)(普)</title>
+    </programme>
   <programme channel="TVBS亚洲" start="20261208000000 +0800" stop="20261208010000 +0800">
     <title lang="zh">地球黃金線</title>
     </programme>
@@ -1928,6 +2102,66 @@
   <programme channel="TVBS亚洲" start="20261210230000 +0800" stop="20261211000000 +0800">
     <title lang="zh">金臨天下</title>
     </programme>
+  <programme channel="TVBS亚洲" start="20261211000000 +0800" stop="20261211010000 +0800">
+    <title lang="zh">地球黃金線</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211010000 +0800" stop="20261211020000 +0800">
+    <title lang="zh">金臨天下</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211020000 +0800" stop="20261211030000 +0800">
+    <title lang="zh">FOCUS全球新聞</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211030000 +0800" stop="20261211040000 +0800">
+    <title lang="zh">少康戰情室</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211040000 +0800" stop="20261211050000 +0800">
+    <title lang="zh">FOCUS國際話題</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211050000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">TVBS財經</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211060000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">金臨天下</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211070000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">FOCUS全球新聞</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211080000 +0800" stop="20261211090000 +0800">
+    <title lang="zh">全球股市線上</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211090000 +0800" stop="20261211100000 +0800">
+    <title lang="zh">健康2.0</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211100000 +0800" stop="20261211110000 +0800">
+    <title lang="zh">國民大會</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211110000 +0800" stop="20261211120000 +0800">
+    <title lang="zh">FOCUS國際話題</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211120000 +0800" stop="20261211130000 +0800">
+    <title lang="zh">FOCUS世界新聞</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211130000 +0800" stop="20261211140000 +0800">
+    <title lang="zh">TVBS財經</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211140000 +0800" stop="20261211180000 +0800">
+    <title lang="zh">新聞大白話</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211180000 +0800" stop="20261211190000 +0800">
+    <title lang="zh">國民大會</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211190000 +0800" stop="20261211200000 +0800">
+    <title lang="zh">FOCUS全球新聞</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211200000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">少康戰情室</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211220000 +0800" stop="20261211230000 +0800">
+    <title lang="zh">地球黃金線</title>
+    </programme>
+  <programme channel="TVBS亚洲" start="20261211230000 +0800" stop="20261212000000 +0800">
+    <title lang="zh">全球股市線上特報</title>
+    </programme>
   <programme channel="东森洋片台" start="20261208015500 +0800" stop="20261208042000 +0800">
     <title lang="zh">28年毀滅倒數</title>
     </programme>
@@ -2014,6 +2248,36 @@
     </programme>
   <programme channel="东森洋片台" start="20261210232000 +0800" stop="20261211013000 +0800">
     <title lang="zh">300壯士-帝國崛起</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211013000 +0800" stop="20261211034500 +0800">
+    <title lang="zh">偷天盜日</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211034500 +0800" stop="20261211055000 +0800">
+    <title lang="zh">波麗萊多里鬼屋</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211055000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">戰略陰謀-神鬼狙擊手</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211080000 +0800" stop="20261211103000 +0800">
+    <title lang="zh">每天回家老婆都在裝死</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211103000 +0800" stop="20261211123500 +0800">
+    <title lang="zh">一秒拳王</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211123500 +0800" stop="20261211150000 +0800">
+    <title lang="zh">怪胎一族</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211150000 +0800" stop="20261211170000 +0800">
+    <title lang="zh">EU衝鋒隊</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211170000 +0800" stop="20261211190000 +0800">
+    <title lang="zh">刀鋒劍客</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211190000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">蜘蛛人-無家日</title>
+    </programme>
+  <programme channel="东森洋片台" start="20261211220000 +0800" stop="20261212003500 +0800">
+    <title lang="zh">樹海村</title>
     </programme>
   <programme channel="非凡新闻" start="20261208000000 +0800" stop="20261208003000 +0800">
     <title lang="zh">深夜新聞</title>
@@ -2231,6 +2495,78 @@
   <programme channel="非凡新闻" start="20261210233000 +0800" stop="20261211000000 +0800">
     <title lang="zh">夜線新聞</title>
     </programme>
+  <programme channel="非凡新闻" start="20261211000000 +0800" stop="20261211003000 +0800">
+    <title lang="zh">深夜新聞</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211003000 +0800" stop="20261211030000 +0800">
+    <title lang="zh">錢線百分百</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211030000 +0800" stop="20261211033000 +0800">
+    <title lang="zh">深夜新聞</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211033000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">錢線百分百</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211060000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">6點晨間新聞</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211070000 +0800" stop="20261211090000 +0800">
+    <title lang="zh">MORNING CALL</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211090000 +0800" stop="20261211100000 +0800">
+    <title lang="zh">非凡最前線</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211100000 +0800" stop="20261211110000 +0800">
+    <title lang="zh">最前線報告</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211110000 +0800" stop="20261211120000 +0800">
+    <title lang="zh">最前線直擊</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211120000 +0800" stop="20261211130000 +0800">
+    <title lang="zh">正午最前線</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211130000 +0800" stop="20261211133500 +0800">
+    <title lang="zh">最前線新聞</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211133500 +0800" stop="20261211140500 +0800">
+    <title lang="zh">金融曼哈頓</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211140500 +0800" stop="20261211143500 +0800">
+    <title lang="zh">股市全芳位</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211143500 +0800" stop="20261211150000 +0800">
+    <title lang="zh">2點整點新聞</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211150000 +0800" stop="20261211153000 +0800">
+    <title lang="zh">3點整點新聞</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211153000 +0800" stop="20261211160000 +0800">
+    <title lang="zh">理財金錢道</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211160000 +0800" stop="20261211165500 +0800">
+    <title lang="zh">4點整點新聞</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211165500 +0800" stop="20261211175500 +0800">
+    <title lang="zh">5點整點新聞</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211175500 +0800" stop="20261211185500 +0800">
+    <title lang="zh">錢線快報1800</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211185500 +0800" stop="20261211195500 +0800">
+    <title lang="zh">7點晚間新聞</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211195500 +0800" stop="20261211203000 +0800">
+    <title lang="zh">財經八點檔</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211203000 +0800" stop="20261211210000 +0800">
+    <title lang="zh">全民i彩券</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211210000 +0800" stop="20261211233000 +0800">
+    <title lang="zh">錢線百分百</title>
+    </programme>
+  <programme channel="非凡新闻" start="20261211233000 +0800" stop="20261212000000 +0800">
+    <title lang="zh">夜線新聞</title>
+    </programme>
   <programme channel="纬来日本台" start="20261208000500 +0800" stop="20261208010000 +0800">
     <title lang="zh">大胃王吃遍巨大美食</title>
     </programme>
@@ -2418,6 +2754,69 @@
     <title lang="zh">大空港</title>
     </programme>
   <programme channel="纬来日本台" start="20261210230000 +0800" stop="20261211000000 +0800">
+    <title lang="zh">深度日本</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211000000 +0800" stop="20261211010000 +0800">
+    <title lang="zh">妙國民糾察隊</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211010000 +0800" stop="20261211030000 +0800">
+    <title lang="zh">日本秘境有房好吃驚</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211030000 +0800" stop="20261211040000 +0800">
+    <title lang="zh">日本我來了</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211040000 +0800" stop="20261211050000 +0800">
+    <title lang="zh">深度日本</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211050000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">妙國民糾察隊</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211060000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">日本秘境有房好吃驚</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211080000 +0800" stop="20261211090000 +0800">
+    <title lang="zh">東野圭吾推理世界特別篇3上</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211090000 +0800" stop="20261211100000 +0800">
+    <title lang="zh">大空港</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211100000 +0800" stop="20261211110000 +0800">
+    <title lang="zh">深度日本</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211110000 +0800" stop="20261211120000 +0800">
+    <title lang="zh">妙國民糾察隊</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211120000 +0800" stop="20261211130000 +0800">
+    <title lang="zh">東野圭吾推理世界特別篇3上</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211130000 +0800" stop="20261211140000 +0800">
+    <title lang="zh">大空港</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211140000 +0800" stop="20261211150000 +0800">
+    <title lang="zh">深度日本</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211150000 +0800" stop="20261211160000 +0800">
+    <title lang="zh">深度日本</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211160000 +0800" stop="20261211170000 +0800">
+    <title lang="zh">妙國民糾察隊</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211170000 +0800" stop="20261211190000 +0800">
+    <title lang="zh">主治醫老實說</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211190000 +0800" stop="20261211200000 +0800">
+    <title lang="zh">深度日本</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211200000 +0800" stop="20261211210000 +0800">
+    <title lang="zh">生活好吃驚</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211210000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">東野圭吾推理世界特別篇3下</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211220000 +0800" stop="20261211232500 +0800">
+    <title lang="zh">99.9刑事專門律師</title>
+    </programme>
+  <programme channel="纬来日本台" start="20261211232500 +0800" stop="20261212002500 +0800">
     <title lang="zh">深度日本</title>
     </programme>
   <programme channel="纬来精采" start="20261208000000 +0800" stop="20261208010000 +0800">
@@ -2632,6 +3031,78 @@
     </programme>
   <programme channel="纬来精采" start="20261210230000 +0800" stop="20261211000000 +0800">
     <title lang="zh">笑傲江湖 (18)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211000000 +0800" stop="20261211010000 +0800">
+    <title lang="zh">來自星星的事 S15(22)(輔12)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211010000 +0800" stop="20261211020000 +0800">
+    <title lang="zh">甄心分享小琳鐺 (89)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211020000 +0800" stop="20261211030000 +0800">
+    <title lang="zh">醫次搞定 S9(2)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211030000 +0800" stop="20261211040000 +0800">
+    <title lang="zh">笑傲江湖 (17)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211040000 +0800" stop="20261211050000 +0800">
+    <title lang="zh">笑傲江湖 (18)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211050000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">風水!有關係 S30(10)(護)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211060000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">笑傲江湖 (17)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211070000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">笑傲江湖 (18)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211080000 +0800" stop="20261211090000 +0800">
+    <title lang="zh">風水!有關係 S30(10)(護)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211090000 +0800" stop="20261211100000 +0800">
+    <title lang="zh">醫次搞定 S9(2)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211100000 +0800" stop="20261211103000 +0800">
+    <title lang="zh">2026-2027 NBA Daily (34)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211103000 +0800" stop="20261211110000 +0800">
+    <title lang="zh">2026-2027 NBA Daily (35)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211110000 +0800" stop="20261211133000 +0800">
+    <title lang="zh">LIVE NBA 金塊 VS 勇士 12/11 例行賽(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211133000 +0800" stop="20261211140000 +0800">
+    <title lang="zh">2026-2027 NBA Daily (24) (調整)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211140000 +0800" stop="20261211150000 +0800">
+    <title lang="zh">醫次搞定 S9(9)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211150000 +0800" stop="20261211160000 +0800">
+    <title lang="zh">笑傲江湖 (17)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211160000 +0800" stop="20261211170000 +0800">
+    <title lang="zh">笑傲江湖 (18)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211170000 +0800" stop="20261211180000 +0800">
+    <title lang="zh">Check in了沒 (2)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211180000 +0800" stop="20261211183000 +0800">
+    <title lang="zh">2026-2027 NBA Daily (25)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211183000 +0800" stop="20261211210000 +0800">
+    <title lang="zh">NBA 老鷹 VS 尼克 11/30 例行賽(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211210000 +0800" stop="20261211213000 +0800">
+    <title lang="zh">2026-2027 NBA Daily (30)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211213000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">2026棒球週報 (27)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211220000 +0800" stop="20261211230000 +0800">
+    <title lang="zh">笑傲江湖 (19)(普)</title>
+    </programme>
+  <programme channel="纬来精采" start="20261211230000 +0800" stop="20261212000000 +0800">
+    <title lang="zh">笑傲江湖 (20)(普)</title>
     </programme>
   <programme channel="台视" start="20261208000000 +0800" stop="20261208010000 +0800">
     <title lang="zh">台視夜線新聞</title>
@@ -2918,6 +3389,99 @@
   <programme channel="台视" start="20261210230000 +0800" stop="20261211000000 +0800">
     <title lang="zh">寶島西米樂守護</title>
     </programme>
+  <programme channel="台视" start="20261211000000 +0800" stop="20261211010000 +0800">
+    <title lang="zh">台視夜線新聞</title>
+    </programme>
+  <programme channel="台视" start="20261211010000 +0800" stop="20261211020000 +0800">
+    <title lang="zh">360行向前衝</title>
+    </programme>
+  <programme channel="台视" start="20261211020000 +0800" stop="20261211030000 +0800">
+    <title lang="zh">台灣名人堂</title>
+    </programme>
+  <programme channel="台视" start="20261211030000 +0800" stop="20261211040000 +0800">
+    <title lang="zh">360行向前衝</title>
+    </programme>
+  <programme channel="台视" start="20261211040000 +0800" stop="20261211050000 +0800">
+    <title lang="zh">台灣名人堂</title>
+    </programme>
+  <programme channel="台视" start="20261211050000 +0800" stop="20261211053000 +0800">
+    <title lang="zh">小站</title>
+    </programme>
+  <programme channel="台视" start="20261211053000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">小站</title>
+    </programme>
+  <programme channel="台视" start="20261211060000 +0800" stop="20261211063000 +0800">
+    <title lang="zh">小站</title>
+    </programme>
+  <programme channel="台视" start="20261211063000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">小站</title>
+    </programme>
+  <programme channel="台视" start="20261211070000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">早安您好台視新聞</title>
+    </programme>
+  <programme channel="台视" start="20261211080000 +0800" stop="20261211085800 +0800">
+    <title lang="zh">早安台灣台語新聞</title>
+    </programme>
+  <programme channel="台视" start="20261211085800 +0800" stop="20261211095800 +0800">
+    <title lang="zh">神機妙算劉伯溫</title>
+    </programme>
+  <programme channel="台视" start="20261211095800 +0800" stop="20261211102800 +0800">
+    <title lang="zh">消費情報讚</title>
+    </programme>
+  <programme channel="台视" start="20261211102800 +0800" stop="20261211105800 +0800">
+    <title lang="zh">消費情報讚</title>
+    </programme>
+  <programme channel="台视" start="20261211105800 +0800" stop="20261211115800 +0800">
+    <title lang="zh">孤戀花</title>
+    </programme>
+  <programme channel="台视" start="20261211115800 +0800" stop="20261211130000 +0800">
+    <title lang="zh">午安您好台視新聞</title>
+    </programme>
+  <programme channel="台视" start="20261211130000 +0800" stop="20261211140000 +0800">
+    <title lang="zh">寶島西米樂守護</title>
+    </programme>
+  <programme channel="台视" start="20261211140000 +0800" stop="20261211150000 +0800">
+    <title lang="zh">寶島西米樂守護</title>
+    </programme>
+  <programme channel="台视" start="20261211150000 +0800" stop="20261211153000 +0800">
+    <title lang="zh">消費情報讚</title>
+    </programme>
+  <programme channel="台视" start="20261211153000 +0800" stop="20261211160000 +0800">
+    <title lang="zh">生活情報通</title>
+    </programme>
+  <programme channel="台视" start="20261211160000 +0800" stop="20261211163000 +0800">
+    <title lang="zh">生活情報通</title>
+    </programme>
+  <programme channel="台视" start="20261211163000 +0800" stop="20261211165800 +0800">
+    <title lang="zh">神奇故事屋</title>
+    </programme>
+  <programme channel="台视" start="20261211165800 +0800" stop="20261211172800 +0800">
+    <title lang="zh">我們這一家</title>
+    </programme>
+  <programme channel="台视" start="20261211172800 +0800" stop="20261211175800 +0800">
+    <title lang="zh">我們這一家</title>
+    </programme>
+  <programme channel="台视" start="20261211175800 +0800" stop="20261211182800 +0800">
+    <title lang="zh">蠟筆小新</title>
+    </programme>
+  <programme channel="台视" start="20261211182800 +0800" stop="20261211185800 +0800">
+    <title lang="zh">蠟筆小新</title>
+    </programme>
+  <programme channel="台视" start="20261211185800 +0800" stop="20261211195900 +0800">
+    <title lang="zh">台視晚間新聞</title>
+    </programme>
+  <programme channel="台视" start="20261211195900 +0800" stop="20261211210000 +0800">
+    <title lang="zh">寶島西米樂守護</title>
+    </programme>
+  <programme channel="台视" start="20261211210000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">寶島西米樂守護</title>
+    </programme>
+  <programme channel="台视" start="20261211220000 +0800" stop="20261211230000 +0800">
+    <title lang="zh">晚安台灣</title>
+    </programme>
+  <programme channel="台视" start="20261211230000 +0800" stop="20261212000000 +0800">
+    <title lang="zh">寶島西米樂守護</title>
+    </programme>
   <programme channel="台视新闻" start="20261208000000 +0800" stop="20261208010000 +0800">
     <title lang="zh">晚安台灣</title>
     </programme>
@@ -3138,6 +3702,81 @@
     <title lang="zh">晚安台灣</title>
     </programme>
   <programme channel="台视新闻" start="20261210230000 +0800" stop="20261211000000 +0800">
+    <title lang="zh">台視夜線新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211000000 +0800" stop="20261211010000 +0800">
+    <title lang="zh">晚安台灣</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211010000 +0800" stop="20261211020000 +0800">
+    <title lang="zh">台視新聞世界報導</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211020000 +0800" stop="20261211030000 +0800">
+    <title lang="zh">0200台視晚間新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211030000 +0800" stop="20261211040000 +0800">
+    <title lang="zh">台視夜線新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211040000 +0800" stop="20261211050000 +0800">
+    <title lang="zh">國際財經脈動</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211050000 +0800" stop="20261211053000 +0800">
+    <title lang="zh">發現科學</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211053000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">發現科學</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211060000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">台灣名人堂</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211070000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">早安您好台視新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211080000 +0800" stop="20261211090000 +0800">
+    <title lang="zh">0800整點新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211090000 +0800" stop="20261211100000 +0800">
+    <title lang="zh">早安最前線</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211100000 +0800" stop="20261211110000 +0800">
+    <title lang="zh">台視10點新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211110000 +0800" stop="20261211115800 +0800">
+    <title lang="zh">台視1100台語新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211115800 +0800" stop="20261211130000 +0800">
+    <title lang="zh">午安您好台視新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211130000 +0800" stop="20261211140000 +0800">
+    <title lang="zh">1300整點新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211140000 +0800" stop="20261211150000 +0800">
+    <title lang="zh">1400整點新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211150000 +0800" stop="20261211161500 +0800">
+    <title lang="zh">1500整點新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211161500 +0800" stop="20261211170000 +0800">
+    <title lang="zh">1600整點新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211170000 +0800" stop="20261211175500 +0800">
+    <title lang="zh">1700整點新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211175500 +0800" stop="20261211185800 +0800">
+    <title lang="zh">台視新聞全球現場</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211185800 +0800" stop="20261211195900 +0800">
+    <title lang="zh">台視晚間新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211195900 +0800" stop="20261211210000 +0800">
+    <title lang="zh">2000整點新聞</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211210000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">台視新聞世界報導</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211220000 +0800" stop="20261211230000 +0800">
+    <title lang="zh">晚安台灣</title>
+    </programme>
+  <programme channel="台视新闻" start="20261211230000 +0800" stop="20261212000000 +0800">
     <title lang="zh">台視夜線新聞</title>
     </programme>
   <programme channel="公视" start="20261208000000 +0800" stop="20261208001000 +0800">
@@ -3449,6 +4088,108 @@
   <programme channel="公视" start="20261210232000 +0800" stop="20261211000000 +0800">
     <title lang="zh">追風者(1)(護)</title>
     </programme>
+  <programme channel="公视" start="20261211000000 +0800" stop="20261211001000 +0800">
+    <title lang="zh">公視越南語新聞(242)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211001000 +0800" stop="20261211002000 +0800">
+    <title lang="zh">公視印尼語新聞(242)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211002000 +0800" stop="20261211003000 +0800">
+    <title lang="zh">公視泰語新聞(242)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211003000 +0800" stop="20261211010000 +0800">
+    <title lang="zh">８點新世界(239)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211010000 +0800" stop="20261211022000 +0800">
+    <title lang="zh">和平陷落(1)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211022000 +0800" stop="20261211030000 +0800">
+    <title lang="zh">追風者(1)(護)</title>
+    </programme>
+  <programme channel="公视" start="20261211030000 +0800" stop="20261211053000 +0800">
+    <title lang="zh">2026第十四屆黑豹旗全國高中棒球大賽(10)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211053000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">行走TIT(295)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211060000 +0800" stop="20261211063000 +0800">
+    <title lang="zh">看公視說英語(8436)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211063000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">水果冰淇淋(2864)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211070000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">公視早安新聞(336)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211080000 +0800" stop="20261211083000 +0800">
+    <title lang="zh">行走TIT(296)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211083000 +0800" stop="20261211084000 +0800">
+    <title lang="zh">公視越南語新聞(242)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211084000 +0800" stop="20261211085000 +0800">
+    <title lang="zh">公視印尼語新聞(242)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211085000 +0800" stop="20261211090000 +0800">
+    <title lang="zh">公視泰語新聞(242)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211090000 +0800" stop="20261211103000 +0800">
+    <title lang="zh">海豬仔(口述影像版)(1)(護)</title>
+    </programme>
+  <programme channel="公视" start="20261211103000 +0800" stop="20261211110000 +0800">
+    <title lang="zh">我媽的婚禮(1)(護)</title>
+    </programme>
+  <programme channel="公视" start="20261211110000 +0800" stop="20261211120000 +0800">
+    <title lang="zh">貝特妮古文明尋寶(7)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211120000 +0800" stop="20261211125500 +0800">
+    <title lang="zh">公視午間新聞(344)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211125500 +0800" stop="20261211130000 +0800">
+    <title lang="zh">PeoPo公民新聞報(237)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211130000 +0800" stop="20261211140000 +0800">
+    <title lang="zh">空中看日本離島(1)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211140000 +0800" stop="20261211150000 +0800">
+    <title lang="zh">起鼓‧出獅(1)(護)</title>
+    </programme>
+  <programme channel="公视" start="20261211150000 +0800" stop="20261211160000 +0800">
+    <title lang="zh">我的婆婆怎麼那麼可愛(32)(護)</title>
+    </programme>
+  <programme channel="公视" start="20261211160000 +0800" stop="20261211163000 +0800">
+    <title lang="zh">公視手語新聞(242)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211163000 +0800" stop="20261211164500 +0800">
+    <title lang="zh">藍色小精靈第三季(49)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211164500 +0800" stop="20261211170000 +0800">
+    <title lang="zh">藍色小精靈第三季(50)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211170000 +0800" stop="20261211173000 +0800">
+    <title lang="zh">歡迎光臨我的牧場2(9)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211173000 +0800" stop="20261211180000 +0800">
+    <title lang="zh">水果冰淇淋(2857)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211180000 +0800" stop="20261211190000 +0800">
+    <title lang="zh">哈！真相大白了(14)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211190000 +0800" stop="20261211200000 +0800">
+    <title lang="zh">公視晚間新聞(344)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211200000 +0800" stop="20261211203000 +0800">
+    <title lang="zh">８點新世界(240)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211203000 +0800" stop="20261211210000 +0800">
+    <title lang="zh">尖鋒對話(240)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211210000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">誰來晚餐17(14)(普)</title>
+    </programme>
+  <programme channel="公视" start="20261211220000 +0800" stop="20261212000000 +0800">
+    <title lang="zh">誰殺了茉莉？(1)(普)</title>
+    </programme>
   <programme channel="信吉卫视" start="20261208000000 +0800" stop="20261208020000 +0800">
     <title lang="zh">與君同樂</title>
     </programme>
@@ -3555,6 +4296,42 @@
     <title lang="zh">黃金八點檔</title>
     </programme>
   <programme channel="信吉卫视" start="20261210220000 +0800" stop="20261211000000 +0800">
+    <title lang="zh">星光夜曲</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211000000 +0800" stop="20261211020000 +0800">
+    <title lang="zh">與君同樂</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211020000 +0800" stop="20261211040000 +0800">
+    <title lang="zh">感情音樂Melody</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211040000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">歡喜來逗陣</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211060000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">早安好心情</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211080000 +0800" stop="20261211100000 +0800">
+    <title lang="zh">鄉親福氣啦</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211100000 +0800" stop="20261211120000 +0800">
+    <title lang="zh">健康快樂作伙來</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211120000 +0800" stop="20261211140000 +0800">
+    <title lang="zh">歡喜來逗陣</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211140000 +0800" stop="20261211160000 +0800">
+    <title lang="zh">與君同樂</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211160000 +0800" stop="20261211180000 +0800">
+    <title lang="zh">感情音樂Melody</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211180000 +0800" stop="20261211200000 +0800">
+    <title lang="zh">金牌K歌秀</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211200000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">黃金八點檔</title>
+    </programme>
+  <programme channel="信吉卫视" start="20261211220000 +0800" stop="20261212000000 +0800">
     <title lang="zh">星光夜曲</title>
     </programme>
   <programme channel="人间卫视" start="20261208000000 +0800" stop="20261208010000 +0800">
@@ -4241,6 +5018,141 @@
   <programme channel="美好生活电视" start="20261210232800 +0800" stop="20261211000000 +0800">
     <title lang="zh">美好2台(普)</title>
     </programme>
+  <programme channel="美好生活电视" start="20261211000000 +0800" stop="20261211003200 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211003200 +0800" stop="20261211010400 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211010400 +0800" stop="20261211013600 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211013600 +0800" stop="20261211020800 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211020800 +0800" stop="20261211024000 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211024000 +0800" stop="20261211031200 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211031200 +0800" stop="20261211034400 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211034400 +0800" stop="20261211041600 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211041600 +0800" stop="20261211044800 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211044800 +0800" stop="20261211052000 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211052000 +0800" stop="20261211055200 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211055200 +0800" stop="20261211062400 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211062400 +0800" stop="20261211065600 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211065600 +0800" stop="20261211072800 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211072800 +0800" stop="20261211080000 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211080000 +0800" stop="20261211083200 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211083200 +0800" stop="20261211090400 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211090400 +0800" stop="20261211093600 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211093600 +0800" stop="20261211100800 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211100800 +0800" stop="20261211104000 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211104000 +0800" stop="20261211111200 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211111200 +0800" stop="20261211114400 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211114400 +0800" stop="20261211121600 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211121600 +0800" stop="20261211124800 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211124800 +0800" stop="20261211132000 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211132000 +0800" stop="20261211135200 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211135200 +0800" stop="20261211142400 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211142400 +0800" stop="20261211145600 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211145600 +0800" stop="20261211152800 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211152800 +0800" stop="20261211160000 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211160000 +0800" stop="20261211163200 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211163200 +0800" stop="20261211170400 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211170400 +0800" stop="20261211173600 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211173600 +0800" stop="20261211180800 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211180800 +0800" stop="20261211184000 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211184000 +0800" stop="20261211191200 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211191200 +0800" stop="20261211194400 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211194400 +0800" stop="20261211201600 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211201600 +0800" stop="20261211204800 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211204800 +0800" stop="20261211212000 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211212000 +0800" stop="20261211215200 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211215200 +0800" stop="20261211222400 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211222400 +0800" stop="20261211225600 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211225600 +0800" stop="20261211232800 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
+  <programme channel="美好生活电视" start="20261211232800 +0800" stop="20261212000000 +0800">
+    <title lang="zh">美好2台(普)</title>
+    </programme>
   <programme channel="tv5info" start="20261208003400 +0800" stop="20261208010000 +0800">
     <title lang="zh">ENFANTS D'HIER(普)</title>
     </programme>
@@ -4715,6 +5627,162 @@
   <programme channel="tv5info" start="20261210234800 +0800" stop="20261211001200 +0800">
     <title lang="zh">AGENCE BRAINSTO(普)</title>
     </programme>
+  <programme channel="tv5info" start="20261211001200 +0800" stop="20261211004000 +0800">
+    <title lang="zh">AGENCE BRAINSTO(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211004000 +0800" stop="20261211010000 +0800">
+    <title lang="zh">CHIC EN VF(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211010000 +0800" stop="20261211024300 +0800">
+    <title lang="zh">LES RIPOUX(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211024300 +0800" stop="20261211030000 +0800">
+    <title lang="zh">EN VOITURE CLARA(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211030000 +0800" stop="20261211032600 +0800">
+    <title lang="zh">64' ACTU(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211032600 +0800" stop="20261211035000 +0800">
+    <title lang="zh">64' DÉBAT(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211035000 +0800" stop="20261211040100 +0800">
+    <title lang="zh">L'INVITÉ(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211040100 +0800" stop="20261211050000 +0800">
+    <title lang="zh">MISE AU POINT(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211050000 +0800" stop="20261211053000 +0800">
+    <title lang="zh">LE JOURNAL DE LA RTBF(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211053000 +0800" stop="20261211055300 +0800">
+    <title lang="zh">UN SI GRAND SOLEIL(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211055300 +0800" stop="20261211060000 +0800">
+    <title lang="zh">VESTIAIRES(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211060000 +0800" stop="20261211063000 +0800">
+    <title lang="zh">ESCAPADES EN SUISSE ITALIENNE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211063000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">LE JOURNAL AFRIQUE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211070000 +0800" stop="20261211073000 +0800">
+    <title lang="zh">L'ACTU(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211073000 +0800" stop="20261211075700 +0800">
+    <title lang="zh">LE JOURNAL DE LA RTS(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211075700 +0800" stop="20261211080000 +0800">
+    <title lang="zh">HIRO'A TUMU - PATRIMOINE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211080000 +0800" stop="20261211083000 +0800">
+    <title lang="zh">LE JOURNAL DE FRANCE 2(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211083000 +0800" stop="20261211085700 +0800">
+    <title lang="zh">64' ACTU(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211085700 +0800" stop="20261211092000 +0800">
+    <title lang="zh">64' DÉBAT(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211092000 +0800" stop="20261211092800 +0800">
+    <title lang="zh">L'INVITÉ(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211092800 +0800" stop="20261211103400 +0800">
+    <title lang="zh">C DANS L'AIR(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211103400 +0800" stop="20261211110000 +0800">
+    <title lang="zh">PISTES VERTES(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211110000 +0800" stop="20261211113000 +0800">
+    <title lang="zh">UN SI GRAND SOLEIL(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211113000 +0800" stop="20261211120000 +0800">
+    <title lang="zh">VROUM(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211120000 +0800" stop="20261211123000 +0800">
+    <title lang="zh">L'ÉPICERIE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211123000 +0800" stop="20261211125800 +0800">
+    <title lang="zh">CHÂTEAU !(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211125800 +0800" stop="20261211132900 +0800">
+    <title lang="zh">6H INFO(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211132900 +0800" stop="20261211134800 +0800">
+    <title lang="zh">TÉLÉMATIN(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211134800 +0800" stop="20261211135000 +0800">
+    <title lang="zh">HIRO'A TUMU - PATRIMOINE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211135000 +0800" stop="20261211141200 +0800">
+    <title lang="zh">TÉLÉMATIN(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211141200 +0800" stop="20261211143000 +0800">
+    <title lang="zh">CHIC EN VF(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211143000 +0800" stop="20261211145800 +0800">
+    <title lang="zh">L'ÉPICERIE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211145800 +0800" stop="20261211153000 +0800">
+    <title lang="zh">SLAM(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211153000 +0800" stop="20261211160000 +0800">
+    <title lang="zh">LE TÉLÉJOURNAL DE RADIO-CANADA(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211160000 +0800" stop="20261211163000 +0800">
+    <title lang="zh">VROUM(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211163000 +0800" stop="20261211170000 +0800">
+    <title lang="zh">LIGUE 1 MCDONALD'S - AVANT-MATCHS(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211170000 +0800" stop="20261211170500 +0800">
+    <title lang="zh">LES COMPTINES DE MARYSE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211170500 +0800" stop="20261211171700 +0800">
+    <title lang="zh">TAMIA(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211171700 +0800" stop="20261211172100 +0800">
+    <title lang="zh">LES 30 TRAVAUX DE CHARLIE ET ELLIOT(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211172100 +0800" stop="20261211173500 +0800">
+    <title lang="zh">LA PETITE POKOU(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211173500 +0800" stop="20261211174700 +0800">
+    <title lang="zh">PARTIE DE CAMPAGNE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211174700 +0800" stop="20261211180100 +0800">
+    <title lang="zh">PARTIE DE CAMPAGNE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211180100 +0800" stop="20261211184900 +0800">
+    <title lang="zh">TOUT LE MONDE VEUT PRENDRE SA PLACE(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211184900 +0800" stop="20261211191400 +0800">
+    <title lang="zh">CONSTRUIRE DEMAIN(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211191400 +0800" stop="20261211193700 +0800">
+    <title lang="zh">UN SI GRAND SOLEIL(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211193700 +0800" stop="20261211203000 +0800">
+    <title lang="zh">ENQUÊTES DE RÉGION(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211203000 +0800" stop="20261211210000 +0800">
+    <title lang="zh">LE JOURNAL DE FRANCE 2(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211210000 +0800" stop="20261211213100 +0800">
+    <title lang="zh">MALONEY(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211213100 +0800" stop="20261211215900 +0800">
+    <title lang="zh">MALONEY(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211215900 +0800" stop="20261211223100 +0800">
+    <title lang="zh">MALONEY(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211223100 +0800" stop="20261211230000 +0800">
+    <title lang="zh">TENDANCE XXI(普)</title>
+    </programme>
+  <programme channel="tv5info" start="20261211230000 +0800" stop="20261212004600 +0800">
+    <title lang="zh">#INVESTIGATION(普)</title>
+    </programme>
   <programme channel="TVBS" start="20261208000000 +0800" stop="20261208010000 +0800">
     <title lang="zh">地球黃金線</title>
     </programme>
@@ -4894,5 +5962,65 @@
     </programme>
   <programme channel="TVBS" start="20261210230000 +0800" stop="20261211000000 +0800">
     <title lang="zh">金臨天下</title>
+    </programme>
+  <programme channel="TVBS" start="20261211000000 +0800" stop="20261211010000 +0800">
+    <title lang="zh">地球黃金線</title>
+    </programme>
+  <programme channel="TVBS" start="20261211010000 +0800" stop="20261211020000 +0800">
+    <title lang="zh">金臨天下</title>
+    </programme>
+  <programme channel="TVBS" start="20261211020000 +0800" stop="20261211030000 +0800">
+    <title lang="zh">FOCUS全球新聞</title>
+    </programme>
+  <programme channel="TVBS" start="20261211030000 +0800" stop="20261211040000 +0800">
+    <title lang="zh">少康戰情室</title>
+    </programme>
+  <programme channel="TVBS" start="20261211040000 +0800" stop="20261211050000 +0800">
+    <title lang="zh">FOCUS國際話題</title>
+    </programme>
+  <programme channel="TVBS" start="20261211050000 +0800" stop="20261211060000 +0800">
+    <title lang="zh">TVBS財經</title>
+    </programme>
+  <programme channel="TVBS" start="20261211060000 +0800" stop="20261211070000 +0800">
+    <title lang="zh">金臨天下</title>
+    </programme>
+  <programme channel="TVBS" start="20261211070000 +0800" stop="20261211080000 +0800">
+    <title lang="zh">FOCUS全球新聞</title>
+    </programme>
+  <programme channel="TVBS" start="20261211080000 +0800" stop="20261211090000 +0800">
+    <title lang="zh">全球股市線上</title>
+    </programme>
+  <programme channel="TVBS" start="20261211090000 +0800" stop="20261211100000 +0800">
+    <title lang="zh">健康2.0</title>
+    </programme>
+  <programme channel="TVBS" start="20261211100000 +0800" stop="20261211110000 +0800">
+    <title lang="zh">國民大會</title>
+    </programme>
+  <programme channel="TVBS" start="20261211110000 +0800" stop="20261211120000 +0800">
+    <title lang="zh">FOCUS國際話題</title>
+    </programme>
+  <programme channel="TVBS" start="20261211120000 +0800" stop="20261211130000 +0800">
+    <title lang="zh">FOCUS世界新聞</title>
+    </programme>
+  <programme channel="TVBS" start="20261211130000 +0800" stop="20261211140000 +0800">
+    <title lang="zh">TVBS財經</title>
+    </programme>
+  <programme channel="TVBS" start="20261211140000 +0800" stop="20261211180000 +0800">
+    <title lang="zh">新聞大白話</title>
+    </programme>
+  <programme channel="TVBS" start="20261211180000 +0800" stop="20261211190000 +0800">
+    <title lang="zh">國民大會</title>
+    </programme>
+  <programme channel="TVBS" start="20261211190000 +0800" stop="20261211200000 +0800">
+    <title lang="zh">FOCUS全球新聞</title>
+    </programme>
+  <programme channel="TVBS" start="20261211200000 +0800" stop="20261211220000 +0800">
+    <title lang="zh">少康戰情室</title>
+    </programme>
+  <programme channel="TVBS" start="20261211220000 +0800" stop="20261211230000 +0800">
+    <title lang="zh">地球黃金線</title>
+    </programme>
+  <programme channel="TVBS" start="20261211230000 +0800" stop="20261212000000 +0800">
+    <title lang="zh">全球股市線上特報</title>
     </programme>
   </tv>
