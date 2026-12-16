@@ -1,12 +1,16 @@
 #EXTM3U x-tvg-url="https://zzf.new.tg/epg.xml" url-tvg="https://zzf.new.tg/epg.xml"
 #EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV1.png" group-title="央视频道",CCTV-1
+http://110.177.183.233:5555/udp/239.1.1.7:8007
+#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV1.png" group-title="央视频道",CCTV-1
+http://110.177.183.233:5555/udp/239.1.1.91:8091
+#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV1.png" group-title="央视频道",CCTV-1
+http://110.177.183.233:5555/udp/239.1.1.102:8102
+#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV1.png" group-title="央视频道",CCTV-1
 http://124.165.232.26:8084/rtp/226.0.2.153:9136
 #EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV1.png" group-title="央视频道",CCTV-1
 http://124.165.232.26:8084/rtp/226.0.2.18:8056
 #EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV1.png" group-title="央视频道",CCTV-1
 http://124.165.232.26:8084/rtp/226.0.2.217:9648
-#EXTINF:-1 tvg-name="CCTV-1" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV1.png" group-title="央视频道",CCTV-1
-http://124.165.232.26:8084/rtp/226.0.2.219:9664
 #EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV2.png" group-title="央视频道",CCTV-2
 http://110.177.183.233:5555/udp/239.1.1.8:8008
 #EXTINF:-1 tvg-name="CCTV-2" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV2.png" group-title="央视频道",CCTV-2
@@ -63,8 +67,6 @@ http://124.165.232.26:8084/rtp/226.0.2.168:9256
 http://171.125.69.219:9999/rtp/226.0.2.168:9256
 #EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV5%2B.png" group-title="央视频道",CCTV-5+
 http://61.134.228.94:8002/rtp/226.0.2.168:9256
-#EXTINF:-1 tvg-name="CCTV-5+" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV5%2B.png" group-title="央视频道",CCTV-5+
-http://flyriven.synology.me:8001/rtp/226.0.2.168:9256
 #EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV6.png" group-title="央视频道",CCTV-6
 http://110.177.183.233:5555/udp/239.1.1.13:8013
 #EXTINF:-1 tvg-name="CCTV-6" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV6.png" group-title="央视频道",CCTV-6
@@ -101,8 +103,6 @@ http://171.125.69.219:9999/rtp/226.0.2.211:9600
 http://171.125.69.219:9999/rtp/226.0.2.25:8112
 #EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV8.png" group-title="央视频道",CCTV-8
 http://61.134.228.94:8002/rtp/226.0.2.211:9600
-#EXTINF:-1 tvg-name="CCTV-8" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV8.png" group-title="央视频道",CCTV-8
-http://jyb7928.host:8066/udp/239.1.1.15:8015
 #EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV9.png" group-title="央视频道",CCTV-9
 http://110.177.183.233:5555/udp/239.1.1.16:8016
 #EXTINF:-1 tvg-name="CCTV-9" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV9.png" group-title="央视频道",CCTV-9
@@ -127,8 +127,6 @@ http://171.125.69.219:9999/rtp/226.0.2.162:9208
 http://171.125.69.219:9999/rtp/226.0.2.27:8128
 #EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV10.png" group-title="央视频道",CCTV-10
 http://61.134.228.94:8002/rtp/226.0.2.162:9208
-#EXTINF:-1 tvg-name="CCTV-10" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV10.png" group-title="央视频道",CCTV-10
-http://jyb7928.host:8066/udp/239.1.1.17:8017
 #EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV11.png" group-title="央视频道",CCTV-11
 http://110.177.183.233:5555/udp/239.1.1.18:8018
 #EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV11.png" group-title="央视频道",CCTV-11
@@ -139,8 +137,6 @@ http://171.125.69.219:9999/rtp/226.0.2.28:8136
 http://61.134.228.94:8002/rtp/226.0.2.28:8136
 #EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV11.png" group-title="央视频道",CCTV-11
 http://flyriven.synology.me:8001/rtp/226.0.2.28:8136
-#EXTINF:-1 tvg-name="CCTV-11" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV11.png" group-title="央视频道",CCTV-11
-http://jyb7928.host:8066/udp/239.1.1.18:8018
 #EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV12.png" group-title="央视频道",CCTV-12
 http://110.177.183.233:5555/udp/239.1.1.19:8019
 #EXTINF:-1 tvg-name="CCTV-12" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV12.png" group-title="央视频道",CCTV-12
@@ -177,8 +173,6 @@ http://171.125.69.219:9999/rtp/226.0.2.166:9240
 http://171.125.69.219:9999/rtp/226.0.2.31:8160
 #EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV14.png" group-title="央视频道",CCTV-14
 http://61.134.228.94:8002/rtp/226.0.2.166:9240
-#EXTINF:-1 tvg-name="CCTV-14" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV14.png" group-title="央视频道",CCTV-14
-http://jyb7928.host:8066/udp/239.1.1.21:8021
 #EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV15.png" group-title="央视频道",CCTV-15
 http://110.177.183.233:5555/udp/239.1.1.22:8022
 #EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV15.png" group-title="央视频道",CCTV-15
@@ -189,8 +183,6 @@ http://171.125.69.219:9999/rtp/226.0.2.32:8168
 http://61.134.228.94:8002/rtp/226.0.2.32:8168
 #EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV15.png" group-title="央视频道",CCTV-15
 http://flyriven.synology.me:8001/rtp/226.0.2.32:8168
-#EXTINF:-1 tvg-name="CCTV-15" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV15.png" group-title="央视频道",CCTV-15
-http://jyb7928.host:8066/udp/239.1.1.22:8022
 #EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV16.png" group-title="央视频道",CCTV-16
 http://110.177.183.233:5555/udp/239.1.1.122:8122
 #EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV16.png" group-title="央视频道",CCTV-16
@@ -201,8 +193,6 @@ http://171.125.69.219:9999/rtp/226.0.2.169:9264
 http://61.134.228.94:8002/rtp/226.0.2.169:9264
 #EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV16.png" group-title="央视频道",CCTV-16
 http://flyriven.synology.me:8001/rtp/226.0.2.169:9264
-#EXTINF:-1 tvg-name="CCTV-16" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV16.png" group-title="央视频道",CCTV-16
-http://jyb7928.host:8066/udp/239.1.1.122:8122
 #EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV17.png" group-title="央视频道",CCTV-17
 http://110.177.183.233:5555/udp/239.1.1.23:8023
 #EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV17.png" group-title="央视频道",CCTV-17
@@ -215,16 +205,12 @@ http://171.125.69.219:9999/rtp/226.0.2.170:9272
 http://171.125.69.219:9999/rtp/226.0.2.207:9568
 #EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV17.png" group-title="央视频道",CCTV-17
 http://61.134.228.94:8002/rtp/226.0.2.170:9272
-#EXTINF:-1 tvg-name="CCTV-17" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CCTV17.png" group-title="央视频道",CCTV-17
-http://jyb7928.host:8066/udp/239.1.1.23:8023
 #EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="央视频道",CCTV世界地理
 http://110.177.183.233:5555/udp/239.1.1.99:8099
 #EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="央视频道",CCTV世界地理
 http://124.165.232.26:8084/rtp/226.0.2.222:9688
 #EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="央视频道",CCTV世界地理
 http://171.125.69.219:9999/rtp/226.0.2.222:9688
-#EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="央视频道",CCTV世界地理
-http://60.223.72.174:8001/rtp/226.0.2.222:9688
 #EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="央视频道",CCTV世界地理
 http://61.134.228.94:8002/rtp/226.0.2.222:9688
 #EXTINF:-1 tvg-name="CCTV世界地理" tvg-logo="https://i.imgur.com/V2ncOXi.png" group-title="央视频道",CCTV世界地理
@@ -238,8 +224,6 @@ http://124.165.232.26:8084/rtp/226.0.2.223:9696
 #EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="央视频道",CCTV兵器科技
 http://171.125.69.219:9999/rtp/226.0.2.223:9696
 #EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="央视频道",CCTV兵器科技
-http://60.223.72.174:8001/rtp/226.0.2.223:9696
-#EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="央视频道",CCTV兵器科技
 http://61.134.228.94:8002/rtp/226.0.2.223:9696
 #EXTINF:-1 tvg-name="CCTV兵器科技" tvg-logo="https://i.imgur.com/QlF96eS.png" group-title="央视频道",CCTV兵器科技
 http://flyriven.synology.me:8001/rtp/226.0.2.223:9696
@@ -251,8 +235,6 @@ http://110.177.183.233:5555/udp/239.1.1.100:8100
 http://124.165.232.26:8084/rtp/226.0.2.216:9640
 #EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="央视频道",CCTV央视台球
 http://171.125.69.219:9999/rtp/226.0.2.216:9640
-#EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="央视频道",CCTV央视台球
-http://60.223.72.174:8001/rtp/226.0.2.216:9640
 #EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="央视频道",CCTV央视台球
 http://61.134.228.94:8002/rtp/226.0.2.216:9640
 #EXTINF:-1 tvg-name="CCTV央视台球" tvg-logo="https://i.imgur.com/WK3keM9.png" group-title="央视频道",CCTV央视台球
@@ -268,8 +250,6 @@ http://124.165.232.26:8084/rtp/226.0.2.226:9720
 #EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="央视频道",CCTV女性时尚
 http://171.125.69.219:9999/rtp/226.0.2.226:9720
 #EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="央视频道",CCTV女性时尚
-http://60.223.72.174:8001/rtp/226.0.2.226:9720
-#EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="央视频道",CCTV女性时尚
 http://61.134.228.94:8002/rtp/226.0.2.226:9720
 #EXTINF:-1 tvg-name="CCTV女性时尚" tvg-logo="https://i.imgur.com/FVbP0aP.png" group-title="央视频道",CCTV女性时尚
 http://flyriven.synology.me:8001/rtp/226.0.2.226:9720
@@ -281,8 +261,6 @@ http://110.177.183.233:5555/udp/239.1.1.95:8095
 http://124.165.232.26:8084/rtp/226.0.2.224:9704
 #EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="央视频道",CCTV怀旧剧场
 http://171.125.69.219:9999/rtp/226.0.2.224:9704
-#EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="央视频道",CCTV怀旧剧场
-http://60.223.72.174:8001/rtp/226.0.2.224:9704
 #EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="央视频道",CCTV怀旧剧场
 http://61.134.228.94:8002/rtp/226.0.2.224:9704
 #EXTINF:-1 tvg-name="CCTV怀旧剧场" tvg-logo="https://i.imgur.com/TVs9PBc.png" group-title="央视频道",CCTV怀旧剧场
@@ -296,8 +274,6 @@ http://124.165.232.26:8084/rtp/226.0.2.218:9656
 #EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://i.imgur.com/U73Q4NW.png" group-title="央视频道",CCTV电视指南
 http://171.125.69.219:9999/rtp/226.0.2.218:9656
 #EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://i.imgur.com/U73Q4NW.png" group-title="央视频道",CCTV电视指南
-http://60.223.72.174:8001/rtp/226.0.2.218:9656
-#EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://i.imgur.com/U73Q4NW.png" group-title="央视频道",CCTV电视指南
 http://61.134.228.94:8002/rtp/226.0.2.218:9656
 #EXTINF:-1 tvg-name="CCTV电视指南" tvg-logo="https://i.imgur.com/U73Q4NW.png" group-title="央视频道",CCTV电视指南
 http://flyriven.synology.me:8001/rtp/226.0.2.218:9656
@@ -309,8 +285,6 @@ http://110.177.183.233:5555/udp/239.1.1.94:8094
 http://124.165.232.26:8084/rtp/226.0.2.221:9680
 #EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="央视频道",CCTV第一剧场
 http://171.125.69.219:9999/rtp/226.0.2.221:9680
-#EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="央视频道",CCTV第一剧场
-http://60.223.72.174:8001/rtp/226.0.2.221:9680
 #EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="央视频道",CCTV第一剧场
 http://61.134.228.94:8002/rtp/226.0.2.221:9680
 #EXTINF:-1 tvg-name="CCTV第一剧场" tvg-logo="https://i.imgur.com/eFxD3hq.png" group-title="央视频道",CCTV第一剧场
@@ -324,8 +298,6 @@ http://124.165.232.26:8084/rtp/226.0.2.227:9728
 #EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="央视频道",CCTV风云剧场
 http://171.125.69.219:9999/rtp/226.0.2.227:9728
 #EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="央视频道",CCTV风云剧场
-http://60.223.72.174:8001/rtp/226.0.2.227:9728
-#EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="央视频道",CCTV风云剧场
 http://61.134.228.94:8002/rtp/226.0.2.227:9728
 #EXTINF:-1 tvg-name="CCTV风云剧场" tvg-logo="https://i.imgur.com/rEttkKm.png" group-title="央视频道",CCTV风云剧场
 http://flyriven.synology.me:8001/rtp/226.0.2.227:9728
@@ -338,8 +310,6 @@ http://124.165.232.26:8084/rtp/226.0.2.225:9712
 #EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="央视频道",CCTV风云足球
 http://171.125.69.219:9999/rtp/226.0.2.225:9712
 #EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="央视频道",CCTV风云足球
-http://60.223.72.174:8001/rtp/226.0.2.225:9712
-#EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="央视频道",CCTV风云足球
 http://61.134.228.94:8002/rtp/226.0.2.225:9712
 #EXTINF:-1 tvg-name="CCTV风云足球" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="央视频道",CCTV风云足球
 http://flyriven.synology.me:8001/rtp/226.0.2.225:9712
@@ -351,8 +321,6 @@ http://110.177.183.233:5555/udp/239.1.1.96:8096
 http://124.165.232.26:8084/rtp/226.0.2.220:9672
 #EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="央视频道",CCTV风云音乐
 http://171.125.69.219:9999/rtp/226.0.2.220:9672
-#EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="央视频道",CCTV风云音乐
-http://60.223.72.174:8001/rtp/226.0.2.220:9672
 #EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="央视频道",CCTV风云音乐
 http://61.134.228.94:8002/rtp/226.0.2.220:9672
 #EXTINF:-1 tvg-name="CCTV风云音乐" tvg-logo="https://i.imgur.com/IiiRmrf.png" group-title="央视频道",CCTV风云音乐
@@ -395,8 +363,6 @@ http://124.165.232.26:8084/rtp/226.0.2.60:8392
 http://171.125.69.219:9999/rtp/226.0.2.60:8392
 #EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",云南卫视
 http://61.134.228.94:8002/rtp/226.0.2.60:8392
-#EXTINF:-1 tvg-name="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",云南卫视
-http://flyriven.synology.me:8001/rtp/226.0.2.60:8392
 #EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="卫视频道",优漫卡通
 http://110.177.183.233:5555/udp/239.1.1.72:8072
 #EXTINF:-1 tvg-name="优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="卫视频道",优漫卡通
@@ -411,8 +377,6 @@ http://171.125.69.219:9999/rtp/226.0.2.62:8408
 http://61.134.228.94:8002/rtp/226.0.2.62:8408
 #EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",兵团卫视
 http://flyriven.synology.me:8001/rtp/226.0.2.62:8408
-#EXTINF:-1 tvg-name="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",兵团卫视
-http://jyb7928.host:8066/udp/239.1.1.58:8058
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙古卫视
 http://110.177.183.233:5555/udp/239.1.1.60:8060
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙古卫视
@@ -423,8 +387,6 @@ http://171.125.69.219:9999/rtp/226.0.2.63:8416
 http://61.134.228.94:8002/rtp/226.0.2.63:8416
 #EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙古卫视
 http://flyriven.synology.me:8001/rtp/226.0.2.63:8416
-#EXTINF:-1 tvg-name="内蒙古卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",内蒙古卫视
-http://jyb7928.host:8066/udp/239.1.1.60:8060
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",农林卫视
 http://110.177.183.233:5555/udp/239.1.1.73:8073
 #EXTINF:-1 tvg-name="农林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",农林卫视
@@ -437,14 +399,12 @@ http://124.165.232.26:8084/rtp/226.0.2.177:9328
 http://124.165.232.26:8084/rtp/226.0.2.39:8224
 #EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",北京卫视
 http://171.125.69.219:9999/rtp/226.0.2.177:9328
+#EXTINF:-1 tvg-name="北京卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",北京卫视
+http://171.125.69.219:9999/rtp/226.0.2.39:8224
 #EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="卫视频道",卡酷动画
 http://124.165.232.26:8084/rtp/226.0.2.57:8368
 #EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="卫视频道",卡酷动画
 http://171.125.69.219:9999/rtp/226.0.2.57:8368
-#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="卫视频道",卡酷动画
-http://60.223.72.115:8001/rtp/226.0.2.57:8368
-#EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="卫视频道",卡酷动画
-http://60.223.72.174:8001/rtp/226.0.2.57:8368
 #EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="卫视频道",卡酷动画
 http://61.134.228.94:8002/rtp/226.0.2.57:8368
 #EXTINF:-1 tvg-name="卡酷动画" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="卫视频道",卡酷动画
@@ -471,8 +431,6 @@ http://110.177.183.233:5555/udp/239.1.1.64:8064
 http://124.165.232.26:8084/rtp/226.0.2.44:8264
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="卫视频道",哈哈炫动
 http://171.125.69.219:9999/rtp/226.0.2.44:8264
-#EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="卫视频道",哈哈炫动
-http://60.223.72.174:8001/rtp/226.0.2.44:8264
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="卫视频道",哈哈炫动
 http://61.134.228.94:8002/rtp/226.0.2.44:8264
 #EXTINF:-1 tvg-name="哈哈炫动" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%93%88%E5%93%88%E7%82%AB%E5%8A%A8.png" group-title="卫视频道",哈哈炫动
@@ -519,8 +477,6 @@ http://171.125.69.219:9999/rtp/226.0.2.64:8424
 http://61.134.228.94:8002/rtp/226.0.2.64:8424
 #EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",宁夏卫视
 http://flyriven.synology.me:8001/rtp/226.0.2.64:8424
-#EXTINF:-1 tvg-name="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",宁夏卫视
-http://jyb7928.host:8066/udp/239.1.1.56:8056
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安徽卫视
 http://110.177.183.233:5555/udp/239.1.1.44:8044
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安徽卫视
@@ -531,6 +487,8 @@ http://124.165.232.26:8084/rtp/226.0.2.37:8208
 http://171.125.69.219:9999/rtp/226.0.2.145:9072
 #EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安徽卫视
 http://171.125.69.219:9999/rtp/226.0.2.37:8208
+#EXTINF:-1 tvg-name="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",安徽卫视
+http://61.134.228.94:8002/rtp/226.0.2.145:9072
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东卫视
 http://110.177.183.233:5555/udp/239.1.1.47:8047
 #EXTINF:-1 tvg-name="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",山东卫视
@@ -587,8 +545,6 @@ http://171.125.69.219:9999/rtp/226.0.2.67:8448
 http://61.134.228.94:8002/rtp/226.0.2.67:8448
 #EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",新疆卫视
 http://flyriven.synology.me:8001/rtp/226.0.2.67:8448
-#EXTINF:-1 tvg-name="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",新疆卫视
-http://jyb7928.host:8066/udp/239.1.1.59:8059
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",江苏卫视
 http://110.177.183.233:5555/udp/239.1.1.35:8035
 #EXTINF:-1 tvg-name="江苏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",江苏卫视
@@ -685,6 +641,10 @@ http://110.177.183.233:5555/udp/239.1.1.28:8028
 http://124.165.232.26:8084/rtp/226.0.2.143:9056
 #EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",湖南卫视
 http://124.165.232.26:8084/rtp/226.0.2.33:8176
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",湖南卫视
+http://171.125.69.219:9999/rtp/226.0.2.143:9056
+#EXTINF:-1 tvg-name="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",湖南卫视
+http://171.125.69.219:9999/rtp/226.0.2.33:8176
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",甘肃卫视
 http://110.177.183.233:5555/udp/239.1.1.51:8051
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",甘肃卫视
@@ -693,8 +653,6 @@ http://124.165.232.26:8084/rtp/226.0.2.55:8352
 http://171.125.69.219:9999/rtp/226.0.2.55:8352
 #EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",甘肃卫视
 http://61.134.228.94:8002/rtp/226.0.2.55:8352
-#EXTINF:-1 tvg-name="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",甘肃卫视
-http://flyriven.synology.me:8001/rtp/226.0.2.55:8352
 #EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",西藏卫视
 http://110.177.183.233:5555/udp/239.1.1.57:8057
 #EXTINF:-1 tvg-name="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",西藏卫视
@@ -771,8 +729,6 @@ http://124.165.232.26:8084/rtp/226.0.2.59:8384
 http://171.125.69.219:9999/rtp/226.0.2.59:8384
 #EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",青海卫视
 http://61.134.228.94:8002/rtp/226.0.2.59:8384
-#EXTINF:-1 tvg-name="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",青海卫视
-http://flyriven.synology.me:8001/rtp/226.0.2.59:8384
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",黑龙江卫视
 http://110.177.183.233:5555/udp/239.1.1.37:8037
 #EXTINF:-1 tvg-name="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="卫视频道",黑龙江卫视
@@ -809,14 +765,10 @@ http://171.125.69.219:9999/rtp/226.0.2.81:8560
 http://61.134.228.94:8002/rtp/226.0.2.81:8560
 #EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BA.png" group-title="影视频道",都市剧场
 http://flyriven.synology.me:8001/rtp/226.0.2.81:8560
-#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BA.png" group-title="影视频道",都市剧场
-http://jyb7928.host:8066/udp/239.1.1.81:8081
 #EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC动作电影
 http://124.165.232.26:8084/rtp/226.0.2.94:8012
 #EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC动作电影
 http://171.125.69.219:9999/rtp/226.0.2.94:8012
-#EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC动作电影
-http://60.223.72.174:8001/rtp/226.0.2.94:8012
 #EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC动作电影
 http://61.134.228.94:8002/rtp/226.0.2.94:8012
 #EXTINF:-1 tvg-name="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC动作电影
@@ -826,8 +778,6 @@ http://124.165.232.26:8084/rtp/226.0.2.240:9820
 #EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="电影频道",CHC家庭影院
 http://171.125.69.219:9999/rtp/226.0.2.240:9820
 #EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="电影频道",CHC家庭影院
-http://60.223.72.174:8001/rtp/226.0.2.240:9820
-#EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="电影频道",CHC家庭影院
 http://61.134.228.94:8002/rtp/226.0.2.240:9820
 #EXTINF:-1 tvg-name="CHC家庭影院" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="电影频道",CHC家庭影院
 http://flyriven.synology.me:8001/rtp/226.0.2.240:9820
@@ -835,10 +785,6 @@ http://flyriven.synology.me:8001/rtp/226.0.2.240:9820
 http://124.165.232.26:8084/rtp/226.0.2.93:8004
 #EXTINF:-1 tvg-name="CHC高清电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E9%AB%98%E6%B8%85%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC高清电影
 http://171.125.69.219:9999/rtp/226.0.2.93:8004
-#EXTINF:-1 tvg-name="CHC高清电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E9%AB%98%E6%B8%85%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC高清电影
-http://60.223.72.115:8001/rtp/226.0.2.93:8004
-#EXTINF:-1 tvg-name="CHC高清电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E9%AB%98%E6%B8%85%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC高清电影
-http://60.223.72.174:8001/rtp/226.0.2.93:8004
 #EXTINF:-1 tvg-name="CHC高清电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E9%AB%98%E6%B8%85%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC高清电影
 http://61.134.228.94:8002/rtp/226.0.2.93:8004
 #EXTINF:-1 tvg-name="CHC高清电影" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/CHC%E9%AB%98%E6%B8%85%E7%94%B5%E5%BD%B1.png" group-title="电影频道",CHC高清电影
@@ -855,8 +801,6 @@ http://61.134.228.94:8002/rtp/226.0.2.183:9376
 http://flyriven.synology.me:8001/rtp/226.0.2.183:9376
 #EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="少儿频道",卡酷少儿
 http://110.177.183.233:5555/udp/239.1.1.62:8062
-#EXTINF:-1 tvg-name="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="少儿频道",卡酷少儿
-http://jyb7928.host:8066/udp/239.1.1.62:8062
 #EXTINF:-1 tvg-name="上海纪实人文" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="纪实频道",上海纪实人文
 http://110.177.183.233:5555/udp/239.1.1.45:8045
 #EXTINF:-1 tvg-name="上海纪实人文" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%BA%AA%E5%AE%9E%E4%BA%BA%E6%96%87.png" group-title="纪实频道",上海纪实人文
@@ -869,8 +813,6 @@ http://124.165.232.26:8084/rtp/226.0.2.194:9464
 http://171.125.69.219:9999/rtp/226.0.2.194:9464
 #EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="纪实频道",金鹰纪实
 http://61.134.228.94:8002/rtp/226.0.2.194:9464
-#EXTINF:-1 tvg-name="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="纪实频道",金鹰纪实
-http://flyriven.synology.me:8001/rtp/226.0.2.194:9464
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="港澳频道",凤凰中文
 http://110.177.183.233:5555/udp/239.1.1.126:8126
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="港澳频道",凤凰中文
@@ -896,10 +838,6 @@ http://124.165.232.26:8084/rtp/226.0.2.69:8464
 #EXTINF:-1 tvg-name="中国教育2" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV2.png" group-title="国教频道",中国教育2
 http://171.125.69.219:9999/rtp/226.0.2.69:8464
 #EXTINF:-1 tvg-name="中国教育2" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV2.png" group-title="国教频道",中国教育2
-http://60.223.72.115:8001/rtp/226.0.2.69:8464
-#EXTINF:-1 tvg-name="中国教育2" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV2.png" group-title="国教频道",中国教育2
-http://60.223.72.174:8001/rtp/226.0.2.69:8464
-#EXTINF:-1 tvg-name="中国教育2" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV2.png" group-title="国教频道",中国教育2
 http://61.134.228.94:8002/rtp/226.0.2.69:8464
 #EXTINF:-1 tvg-name="中国教育2" tvg-logo="https://gcore.jsdelivr.net/gh/wanglindl/TVlogo@main/img/CETV2.png" group-title="国教频道",中国教育2
 http://flyriven.synology.me:8001/rtp/226.0.2.69:8464
@@ -918,8 +856,6 @@ http://124.165.232.26:8084/rtp/226.0.2.76:8520
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%9C%E6%96%B9%E8%B4%A2%E7%BB%8F.png" group-title="主题频道",东方财经
 http://171.125.69.219:9999/rtp/226.0.2.76:8520
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%9C%E6%96%B9%E8%B4%A2%E7%BB%8F.png" group-title="主题频道",东方财经
-http://60.223.72.174:8001/rtp/226.0.2.76:8520
-#EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%9C%E6%96%B9%E8%B4%A2%E7%BB%8F.png" group-title="主题频道",东方财经
 http://61.134.228.94:8002/rtp/226.0.2.76:8520
 #EXTINF:-1 tvg-name="东方财经" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%9C%E6%96%B9%E8%B4%A2%E7%BB%8F.png" group-title="主题频道",东方财经
 http://flyriven.synology.me:8001/rtp/226.0.2.76:8520
@@ -935,16 +871,12 @@ http://171.125.69.219:9999/rtp/226.0.2.83:8576
 http://61.134.228.94:8002/rtp/226.0.2.83:8576
 #EXTINF:-1 tvg-name="法治天地" tvg-logo="https://i.imgur.com/QcO5Gxl.png" group-title="主题频道",法治天地
 http://flyriven.synology.me:8001/rtp/226.0.2.83:8576
-#EXTINF:-1 tvg-name="法治天地" tvg-logo="https://i.imgur.com/QcO5Gxl.png" group-title="主题频道",法治天地
-http://jyb7928.host:8066/udp/239.1.1.79:8079
 #EXTINF:-1 tvg-name="中华特产" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%8D%8E%E7%89%B9%E4%BA%A7.png" group-title="数字频道",中华特产
 http://110.177.183.233:5555/udp/239.1.1.106:8106
 #EXTINF:-1 tvg-name="中华特产" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%8D%8E%E7%89%B9%E4%BA%A7.png" group-title="数字频道",中华特产
 http://124.165.232.26:8084/rtp/226.0.2.128:8936
 #EXTINF:-1 tvg-name="中华特产" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%8D%8E%E7%89%B9%E4%BA%A7.png" group-title="数字频道",中华特产
 http://171.125.69.219:9999/rtp/226.0.2.128:8936
-#EXTINF:-1 tvg-name="中华特产" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%8D%8E%E7%89%B9%E4%BA%A7.png" group-title="数字频道",中华特产
-http://60.223.72.174:8001/rtp/226.0.2.128:8936
 #EXTINF:-1 tvg-name="中华特产" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%8D%8E%E7%89%B9%E4%BA%A7.png" group-title="数字频道",中华特产
 http://61.134.228.94:8002/rtp/226.0.2.128:8936
 #EXTINF:-1 tvg-name="中华特产" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%8D%8E%E7%89%B9%E4%BA%A7.png" group-title="数字频道",中华特产
@@ -958,8 +890,6 @@ http://124.165.232.26:8084/rtp/226.0.2.103:8736
 #EXTINF:-1 tvg-name="中国天气" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%B0%94.png" group-title="数字频道",中国天气
 http://171.125.69.219:9999/rtp/226.0.2.103:8736
 #EXTINF:-1 tvg-name="中国天气" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%B0%94.png" group-title="数字频道",中国天气
-http://60.223.72.174:8001/rtp/226.0.2.103:8736
-#EXTINF:-1 tvg-name="中国天气" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%B0%94.png" group-title="数字频道",中国天气
 http://61.134.228.94:8002/rtp/226.0.2.103:8736
 #EXTINF:-1 tvg-name="中国天气" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%B0%94.png" group-title="数字频道",中国天气
 http://flyriven.synology.me:8001/rtp/226.0.2.103:8736
@@ -972,8 +902,6 @@ http://124.165.232.26:8084/rtp/226.0.2.102:8728
 #EXTINF:-1 tvg-name="书画频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B9%A6%E7%94%BB%E9%A2%91%E9%81%93.png" group-title="数字频道",书画频道
 http://171.125.69.219:9999/rtp/226.0.2.102:8728
 #EXTINF:-1 tvg-name="书画频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B9%A6%E7%94%BB%E9%A2%91%E9%81%93.png" group-title="数字频道",书画频道
-http://60.223.72.174:8001/rtp/226.0.2.102:8728
-#EXTINF:-1 tvg-name="书画频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B9%A6%E7%94%BB%E9%A2%91%E9%81%93.png" group-title="数字频道",书画频道
 http://61.134.228.94:8002/rtp/226.0.2.102:8728
 #EXTINF:-1 tvg-name="书画频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%B9%A6%E7%94%BB%E9%A2%91%E9%81%93.png" group-title="数字频道",书画频道
 http://flyriven.synology.me:8001/rtp/226.0.2.102:8728
@@ -984,8 +912,6 @@ http://124.165.232.26:8084/rtp/226.0.2.119:8864
 #EXTINF:-1 tvg-name="优优宝贝" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%BC%98%E4%BC%98%E5%AE%9D%E8%B4%9D.png" group-title="数字频道",优优宝贝
 http://171.125.69.219:9999/rtp/226.0.2.119:8864
 #EXTINF:-1 tvg-name="优优宝贝" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%BC%98%E4%BC%98%E5%AE%9D%E8%B4%9D.png" group-title="数字频道",优优宝贝
-http://60.223.72.174:8001/rtp/226.0.2.119:8864
-#EXTINF:-1 tvg-name="优优宝贝" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%BC%98%E4%BC%98%E5%AE%9D%E8%B4%9D.png" group-title="数字频道",优优宝贝
 http://61.134.228.94:8002/rtp/226.0.2.119:8864
 #EXTINF:-1 tvg-name="优优宝贝" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E4%BC%98%E4%BC%98%E5%AE%9D%E8%B4%9D.png" group-title="数字频道",优优宝贝
 http://flyriven.synology.me:8001/rtp/226.0.2.119:8864
@@ -995,10 +921,6 @@ http://jyb7928.host:8066/udp/239.1.1.114:8114
 http://124.165.232.26:8084/rtp/226.0.2.121:8880
 #EXTINF:-1 tvg-name="先锋乒羽" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%85%88%E9%94%8B%E4%B9%92%E7%BE%BD.png" group-title="数字频道",先锋乒羽
 http://171.125.69.219:9999/rtp/226.0.2.121:8880
-#EXTINF:-1 tvg-name="先锋乒羽" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%85%88%E9%94%8B%E4%B9%92%E7%BE%BD.png" group-title="数字频道",先锋乒羽
-http://60.223.72.115:8001/rtp/226.0.2.121:8880
-#EXTINF:-1 tvg-name="先锋乒羽" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%85%88%E9%94%8B%E4%B9%92%E7%BE%BD.png" group-title="数字频道",先锋乒羽
-http://60.223.72.174:8001/rtp/226.0.2.121:8880
 #EXTINF:-1 tvg-name="先锋乒羽" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%85%88%E9%94%8B%E4%B9%92%E7%BE%BD.png" group-title="数字频道",先锋乒羽
 http://61.134.228.94:8002/rtp/226.0.2.121:8880
 #EXTINF:-1 tvg-name="先锋乒羽" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%85%88%E9%94%8B%E4%B9%92%E7%BE%BD.png" group-title="数字频道",先锋乒羽
@@ -1014,8 +936,6 @@ http://124.165.232.26:8084/rtp/226.0.2.123:8896
 #EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="数字频道",四海钓鱼
 http://171.125.69.219:9999/rtp/226.0.2.123:8896
 #EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="数字频道",四海钓鱼
-http://60.223.72.174:8001/rtp/226.0.2.123:8896
-#EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="数字频道",四海钓鱼
 http://61.134.228.94:8002/rtp/226.0.2.123:8896
 #EXTINF:-1 tvg-name="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="数字频道",四海钓鱼
 http://flyriven.synology.me:8001/rtp/226.0.2.123:8896
@@ -1025,10 +945,6 @@ http://jyb7928.host:8066/udp/239.1.1.111:8111
 http://124.165.232.26:8084/rtp/226.0.2.116:8840
 #EXTINF:-1 tvg-name="国学频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%9B%BD%E5%AD%A6%E9%A2%91%E9%81%93.png" group-title="数字频道",国学频道
 http://171.125.69.219:9999/rtp/226.0.2.116:8840
-#EXTINF:-1 tvg-name="国学频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%9B%BD%E5%AD%A6%E9%A2%91%E9%81%93.png" group-title="数字频道",国学频道
-http://60.223.72.115:8001/rtp/226.0.2.116:8840
-#EXTINF:-1 tvg-name="国学频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%9B%BD%E5%AD%A6%E9%A2%91%E9%81%93.png" group-title="数字频道",国学频道
-http://60.223.72.174:8001/rtp/226.0.2.116:8840
 #EXTINF:-1 tvg-name="国学频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%9B%BD%E5%AD%A6%E9%A2%91%E9%81%93.png" group-title="数字频道",国学频道
 http://61.134.228.94:8002/rtp/226.0.2.116:8840
 #EXTINF:-1 tvg-name="国学频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%9B%BD%E5%AD%A6%E9%A2%91%E9%81%93.png" group-title="数字频道",国学频道
@@ -1048,8 +964,6 @@ http://124.165.232.26:8084/rtp/226.0.2.110:8792
 #EXTINF:-1 tvg-name="文物宝库" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%96%87%E7%89%A9%E5%AE%9D%E5%BA%93.png" group-title="数字频道",文物宝库
 http://171.125.69.219:9999/rtp/226.0.2.110:8792
 #EXTINF:-1 tvg-name="文物宝库" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%96%87%E7%89%A9%E5%AE%9D%E5%BA%93.png" group-title="数字频道",文物宝库
-http://60.223.72.174:8001/rtp/226.0.2.110:8792
-#EXTINF:-1 tvg-name="文物宝库" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%96%87%E7%89%A9%E5%AE%9D%E5%BA%93.png" group-title="数字频道",文物宝库
 http://61.134.228.94:8002/rtp/226.0.2.110:8792
 #EXTINF:-1 tvg-name="文物宝库" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%96%87%E7%89%A9%E5%AE%9D%E5%BA%93.png" group-title="数字频道",文物宝库
 http://flyriven.synology.me:8001/rtp/226.0.2.110:8792
@@ -1058,8 +972,6 @@ http://124.165.232.26:8084/rtp/226.0.2.115:8832
 #EXTINF:-1 tvg-name="梨园频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%A2%A8%E5%9B%AD%E9%A2%91%E9%81%93.png" group-title="数字频道",梨园频道
 http://171.125.69.219:9999/rtp/226.0.2.115:8832
 #EXTINF:-1 tvg-name="梨园频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%A2%A8%E5%9B%AD%E9%A2%91%E9%81%93.png" group-title="数字频道",梨园频道
-http://60.223.72.174:8001/rtp/226.0.2.115:8832
-#EXTINF:-1 tvg-name="梨园频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%A2%A8%E5%9B%AD%E9%A2%91%E9%81%93.png" group-title="数字频道",梨园频道
 http://61.134.228.94:8002/rtp/226.0.2.115:8832
 #EXTINF:-1 tvg-name="梨园频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%A2%A8%E5%9B%AD%E9%A2%91%E9%81%93.png" group-title="数字频道",梨园频道
 http://flyriven.synology.me:8001/rtp/226.0.2.115:8832
@@ -1067,8 +979,6 @@ http://flyriven.synology.me:8001/rtp/226.0.2.115:8832
 http://124.165.232.26:8084/rtp/226.0.2.97:8688
 #EXTINF:-1 tvg-name="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="数字频道",武术世界
 http://171.125.69.219:9999/rtp/226.0.2.97:8688
-#EXTINF:-1 tvg-name="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="数字频道",武术世界
-http://60.223.72.174:8001/rtp/226.0.2.97:8688
 #EXTINF:-1 tvg-name="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="数字频道",武术世界
 http://61.134.228.94:8002/rtp/226.0.2.97:8688
 #EXTINF:-1 tvg-name="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="数字频道",武术世界
@@ -1090,8 +1000,6 @@ http://124.165.232.26:8084/rtp/226.0.2.111:8800
 #EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="数字频道",环球奇观
 http://171.125.69.219:9999/rtp/226.0.2.111:8800
 #EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="数字频道",环球奇观
-http://60.223.72.174:8001/rtp/226.0.2.111:8800
-#EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="数字频道",环球奇观
 http://61.134.228.94:8002/rtp/226.0.2.111:8800
 #EXTINF:-1 tvg-name="环球奇观" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%8E%AF%E7%90%83%E5%A5%87%E8%A7%82.png" group-title="数字频道",环球奇观
 http://flyriven.synology.me:8001/rtp/226.0.2.111:8800
@@ -1103,8 +1011,6 @@ http://110.177.183.233:5555/udp/239.1.1.116:8116
 http://124.165.232.26:8084/rtp/226.0.2.127:8928
 #EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" group-title="数字频道",环球旅游
 http://171.125.69.219:9999/rtp/226.0.2.127:8928
-#EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" group-title="数字频道",环球旅游
-http://60.223.72.174:8001/rtp/226.0.2.127:8928
 #EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" group-title="数字频道",环球旅游
 http://61.134.228.94:8002/rtp/226.0.2.127:8928
 #EXTINF:-1 tvg-name="环球旅游" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%8E%AF%E7%90%83%E6%97%85%E6%B8%B8.png" group-title="数字频道",环球旅游
@@ -1128,8 +1034,6 @@ http://124.165.232.26:8084/rtp/226.0.2.132:8968
 #EXTINF:-1 tvg-name="百姓健康" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%99%BE%E5%A7%93%E5%81%A5%E5%BA%B7.png" group-title="数字频道",百姓健康
 http://171.125.69.219:9999/rtp/226.0.2.132:8968
 #EXTINF:-1 tvg-name="百姓健康" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%99%BE%E5%A7%93%E5%81%A5%E5%BA%B7.png" group-title="数字频道",百姓健康
-http://60.223.72.174:8001/rtp/226.0.2.132:8968
-#EXTINF:-1 tvg-name="百姓健康" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%99%BE%E5%A7%93%E5%81%A5%E5%BA%B7.png" group-title="数字频道",百姓健康
 http://61.134.228.94:8002/rtp/226.0.2.132:8968
 #EXTINF:-1 tvg-name="百姓健康" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E7%99%BE%E5%A7%93%E5%81%A5%E5%BA%B7.png" group-title="数字频道",百姓健康
 http://flyriven.synology.me:8001/rtp/226.0.2.132:8968
@@ -1141,8 +1045,6 @@ http://110.177.183.233:5555/udp/239.1.1.87:8087
 http://124.165.232.26:8084/rtp/226.0.2.112:8808
 #EXTINF:-1 tvg-name="老故事" tvg-logo="https://i.imgur.com/mICAYWt.png" group-title="数字频道",老故事
 http://171.125.69.219:9999/rtp/226.0.2.112:8808
-#EXTINF:-1 tvg-name="老故事" tvg-logo="https://i.imgur.com/mICAYWt.png" group-title="数字频道",老故事
-http://60.223.72.174:8001/rtp/226.0.2.112:8808
 #EXTINF:-1 tvg-name="老故事" tvg-logo="https://i.imgur.com/mICAYWt.png" group-title="数字频道",老故事
 http://61.134.228.94:8002/rtp/226.0.2.112:8808
 #EXTINF:-1 tvg-name="老故事" tvg-logo="https://i.imgur.com/mICAYWt.png" group-title="数字频道",老故事
@@ -1169,16 +1071,12 @@ http://171.125.69.219:9999/rtp/226.0.2.139:9024
 http://61.134.228.94:8002/rtp/226.0.2.139:9024
 #EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8B.png" group-title="数字频道",财富天下
 http://flyriven.synology.me:8001/rtp/226.0.2.139:9024
-#EXTINF:-1 tvg-name="财富天下" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8B.png" group-title="数字频道",财富天下
-http://jyb7928.host:8066/udp/239.1.1.113:8113
 #EXTINF:-1 tvg-name="车迷频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%BD%A6%E8%BF%B7%E9%A2%91%E9%81%93.png" group-title="数字频道",车迷频道
 http://110.177.183.233:5555/udp/239.1.1.109:8109
 #EXTINF:-1 tvg-name="车迷频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%BD%A6%E8%BF%B7%E9%A2%91%E9%81%93.png" group-title="数字频道",车迷频道
 http://124.165.232.26:8084/rtp/226.0.2.138:9016
 #EXTINF:-1 tvg-name="车迷频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%BD%A6%E8%BF%B7%E9%A2%91%E9%81%93.png" group-title="数字频道",车迷频道
 http://171.125.69.219:9999/rtp/226.0.2.138:9016
-#EXTINF:-1 tvg-name="车迷频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%BD%A6%E8%BF%B7%E9%A2%91%E9%81%93.png" group-title="数字频道",车迷频道
-http://60.223.72.174:8001/rtp/226.0.2.138:9016
 #EXTINF:-1 tvg-name="车迷频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%BD%A6%E8%BF%B7%E9%A2%91%E9%81%93.png" group-title="数字频道",车迷频道
 http://61.134.228.94:8002/rtp/226.0.2.138:9016
 #EXTINF:-1 tvg-name="车迷频道" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E8%BD%A6%E8%BF%B7%E9%A2%91%E9%81%93.png" group-title="数字频道",车迷频道
@@ -1194,10 +1092,6 @@ http://124.165.232.26:8084/rtp/226.0.2.232:9772
 #EXTINF:-1 tvg-name="大同教育" tvg-logo="https://zzf.new.tg/data/logos/b13688a004be.png" group-title="地方频道",大同教育
 http://171.125.69.219:9999/rtp/226.0.2.232:9772
 #EXTINF:-1 tvg-name="大同教育" tvg-logo="https://zzf.new.tg/data/logos/b13688a004be.png" group-title="地方频道",大同教育
-http://60.223.72.115:8001/rtp/226.0.2.232:9772
-#EXTINF:-1 tvg-name="大同教育" tvg-logo="https://zzf.new.tg/data/logos/b13688a004be.png" group-title="地方频道",大同教育
-http://60.223.72.174:8001/rtp/226.0.2.232:9772
-#EXTINF:-1 tvg-name="大同教育" tvg-logo="https://zzf.new.tg/data/logos/b13688a004be.png" group-title="地方频道",大同教育
 http://61.134.228.94:8002/rtp/226.0.2.232:9772
 #EXTINF:-1 tvg-name="大同教育" tvg-logo="https://zzf.new.tg/data/logos/b13688a004be.png" group-title="地方频道",大同教育
 http://flyriven.synology.me:8001/rtp/226.0.2.232:9772
@@ -1205,10 +1099,6 @@ http://flyriven.synology.me:8001/rtp/226.0.2.232:9772
 http://124.165.232.26:8084/rtp/226.0.2.201:9520
 #EXTINF:-1 tvg-name="太原1" tvg-logo="https://zzf.new.tg/data/logos/c556e93342a5.png" group-title="地方频道",太原1
 http://171.125.69.219:9999/rtp/226.0.2.201:9520
-#EXTINF:-1 tvg-name="太原1" tvg-logo="https://zzf.new.tg/data/logos/c556e93342a5.png" group-title="地方频道",太原1
-http://60.223.72.115:8001/rtp/226.0.2.201:9520
-#EXTINF:-1 tvg-name="太原1" tvg-logo="https://zzf.new.tg/data/logos/c556e93342a5.png" group-title="地方频道",太原1
-http://60.223.72.174:8001/rtp/226.0.2.201:9520
 #EXTINF:-1 tvg-name="太原1" tvg-logo="https://zzf.new.tg/data/logos/c556e93342a5.png" group-title="地方频道",太原1
 http://61.134.228.94:8002/rtp/226.0.2.201:9520
 #EXTINF:-1 tvg-name="太原1" tvg-logo="https://zzf.new.tg/data/logos/c556e93342a5.png" group-title="地方频道",太原1
@@ -1218,10 +1108,6 @@ http://124.165.232.26:8084/rtp/226.0.2.202:9528
 #EXTINF:-1 tvg-name="太原2" tvg-logo="https://zzf.new.tg/data/logos/ac0a155864d1.png" group-title="地方频道",太原2
 http://171.125.69.219:9999/rtp/226.0.2.202:9528
 #EXTINF:-1 tvg-name="太原2" tvg-logo="https://zzf.new.tg/data/logos/ac0a155864d1.png" group-title="地方频道",太原2
-http://60.223.72.115:8001/rtp/226.0.2.202:9528
-#EXTINF:-1 tvg-name="太原2" tvg-logo="https://zzf.new.tg/data/logos/ac0a155864d1.png" group-title="地方频道",太原2
-http://60.223.72.174:8001/rtp/226.0.2.202:9528
-#EXTINF:-1 tvg-name="太原2" tvg-logo="https://zzf.new.tg/data/logos/ac0a155864d1.png" group-title="地方频道",太原2
 http://61.134.228.94:8002/rtp/226.0.2.202:9528
 #EXTINF:-1 tvg-name="太原2" tvg-logo="https://zzf.new.tg/data/logos/ac0a155864d1.png" group-title="地方频道",太原2
 http://flyriven.synology.me:8001/rtp/226.0.2.202:9528
@@ -1229,10 +1115,6 @@ http://flyriven.synology.me:8001/rtp/226.0.2.202:9528
 http://124.165.232.26:8084/rtp/226.0.2.203:9536
 #EXTINF:-1 tvg-name="太原3" tvg-logo="https://zzf.new.tg/data/logos/69a078ee189e.png" group-title="地方频道",太原3
 http://171.125.69.219:9999/rtp/226.0.2.203:9536
-#EXTINF:-1 tvg-name="太原3" tvg-logo="https://zzf.new.tg/data/logos/69a078ee189e.png" group-title="地方频道",太原3
-http://60.223.72.115:8001/rtp/226.0.2.203:9536
-#EXTINF:-1 tvg-name="太原3" tvg-logo="https://zzf.new.tg/data/logos/69a078ee189e.png" group-title="地方频道",太原3
-http://60.223.72.174:8001/rtp/226.0.2.203:9536
 #EXTINF:-1 tvg-name="太原3" tvg-logo="https://zzf.new.tg/data/logos/69a078ee189e.png" group-title="地方频道",太原3
 http://61.134.228.94:8002/rtp/226.0.2.203:9536
 #EXTINF:-1 tvg-name="太原3" tvg-logo="https://zzf.new.tg/data/logos/69a078ee189e.png" group-title="地方频道",太原3
@@ -1242,10 +1124,6 @@ http://124.165.232.26:8084/rtp/226.0.2.204:9544
 #EXTINF:-1 tvg-name="太原4" tvg-logo="https://zzf.new.tg/data/logos/7721464648d3.png" group-title="地方频道",太原4
 http://171.125.69.219:9999/rtp/226.0.2.204:9544
 #EXTINF:-1 tvg-name="太原4" tvg-logo="https://zzf.new.tg/data/logos/7721464648d3.png" group-title="地方频道",太原4
-http://60.223.72.115:8001/rtp/226.0.2.204:9544
-#EXTINF:-1 tvg-name="太原4" tvg-logo="https://zzf.new.tg/data/logos/7721464648d3.png" group-title="地方频道",太原4
-http://60.223.72.174:8001/rtp/226.0.2.204:9544
-#EXTINF:-1 tvg-name="太原4" tvg-logo="https://zzf.new.tg/data/logos/7721464648d3.png" group-title="地方频道",太原4
 http://61.134.228.94:8002/rtp/226.0.2.204:9544
 #EXTINF:-1 tvg-name="太原4" tvg-logo="https://zzf.new.tg/data/logos/7721464648d3.png" group-title="地方频道",太原4
 http://flyriven.synology.me:8001/rtp/226.0.2.204:9544
@@ -1253,10 +1131,6 @@ http://flyriven.synology.me:8001/rtp/226.0.2.204:9544
 http://124.165.232.26:8084/rtp/226.0.2.205:9552
 #EXTINF:-1 tvg-name="太原5" tvg-logo="https://zzf.new.tg/data/logos/4235498907ec.png" group-title="地方频道",太原5
 http://171.125.69.219:9999/rtp/226.0.2.205:9552
-#EXTINF:-1 tvg-name="太原5" tvg-logo="https://zzf.new.tg/data/logos/4235498907ec.png" group-title="地方频道",太原5
-http://60.223.72.115:8001/rtp/226.0.2.205:9552
-#EXTINF:-1 tvg-name="太原5" tvg-logo="https://zzf.new.tg/data/logos/4235498907ec.png" group-title="地方频道",太原5
-http://60.223.72.174:8001/rtp/226.0.2.205:9552
 #EXTINF:-1 tvg-name="太原5" tvg-logo="https://zzf.new.tg/data/logos/4235498907ec.png" group-title="地方频道",太原5
 http://61.134.228.94:8002/rtp/226.0.2.205:9552
 #EXTINF:-1 tvg-name="太原5" tvg-logo="https://zzf.new.tg/data/logos/4235498907ec.png" group-title="地方频道",太原5
@@ -1270,10 +1144,6 @@ http://124.165.232.26:8084/rtp/226.0.2.206:9560
 #EXTINF:-1 tvg-name="太原教育" tvg-logo="https://zzf.new.tg/data/logos/ed0de811a0f1.png" group-title="地方频道",太原教育
 http://171.125.69.219:9999/rtp/226.0.2.206:9560
 #EXTINF:-1 tvg-name="太原教育" tvg-logo="https://zzf.new.tg/data/logos/ed0de811a0f1.png" group-title="地方频道",太原教育
-http://60.223.72.115:8001/rtp/226.0.2.206:9560
-#EXTINF:-1 tvg-name="太原教育" tvg-logo="https://zzf.new.tg/data/logos/ed0de811a0f1.png" group-title="地方频道",太原教育
-http://60.223.72.174:8001/rtp/226.0.2.206:9560
-#EXTINF:-1 tvg-name="太原教育" tvg-logo="https://zzf.new.tg/data/logos/ed0de811a0f1.png" group-title="地方频道",太原教育
 http://61.134.228.94:8002/rtp/226.0.2.206:9560
 #EXTINF:-1 tvg-name="太原教育" tvg-logo="https://zzf.new.tg/data/logos/ed0de811a0f1.png" group-title="地方频道",太原教育
 http://flyriven.synology.me:8001/rtp/226.0.2.206:9560
@@ -1281,10 +1151,6 @@ http://flyriven.synology.me:8001/rtp/226.0.2.206:9560
 http://124.165.232.26:8084/rtp/226.0.2.130:8952
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="地方频道",山东教育
 http://171.125.69.219:9999/rtp/226.0.2.130:8952
-#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="地方频道",山东教育
-http://60.223.72.115:8001/rtp/226.0.2.130:8952
-#EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="地方频道",山东教育
-http://60.223.72.174:8001/rtp/226.0.2.130:8952
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="地方频道",山东教育
 http://61.134.228.94:8002/rtp/226.0.2.130:8952
 #EXTINF:-1 tvg-name="山东教育" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="地方频道",山东教育
@@ -1380,10 +1246,6 @@ http://124.165.232.26:8084/rtp/226.0.2.95:8672
 #EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://zzf.new.tg/data/logos/0f3e9be36150.png" group-title="地方频道",重庆汽摩
 http://171.125.69.219:9999/rtp/226.0.2.95:8672
 #EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://zzf.new.tg/data/logos/0f3e9be36150.png" group-title="地方频道",重庆汽摩
-http://60.223.72.115:8001/rtp/226.0.2.95:8672
-#EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://zzf.new.tg/data/logos/0f3e9be36150.png" group-title="地方频道",重庆汽摩
-http://60.223.72.174:8001/rtp/226.0.2.95:8672
-#EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://zzf.new.tg/data/logos/0f3e9be36150.png" group-title="地方频道",重庆汽摩
 http://61.134.228.94:8002/rtp/226.0.2.95:8672
 #EXTINF:-1 tvg-name="重庆汽摩" tvg-logo="https://zzf.new.tg/data/logos/0f3e9be36150.png" group-title="地方频道",重庆汽摩
 http://flyriven.synology.me:8001/rtp/226.0.2.95:8672
@@ -1392,10 +1254,6 @@ http://124.165.232.26:8084/rtp/226.0.2.233:9776
 #EXTINF:-1 tvg-name="阳泉-1新闻综合" tvg-logo="https://zzf.new.tg/data/logos/725b6e6bf092.png" group-title="地方频道",阳泉-1新闻综合
 http://171.125.69.219:9999/rtp/226.0.2.233:9776
 #EXTINF:-1 tvg-name="阳泉-1新闻综合" tvg-logo="https://zzf.new.tg/data/logos/725b6e6bf092.png" group-title="地方频道",阳泉-1新闻综合
-http://60.223.72.115:8001/rtp/226.0.2.233:9776
-#EXTINF:-1 tvg-name="阳泉-1新闻综合" tvg-logo="https://zzf.new.tg/data/logos/725b6e6bf092.png" group-title="地方频道",阳泉-1新闻综合
-http://60.223.72.174:8001/rtp/226.0.2.233:9776
-#EXTINF:-1 tvg-name="阳泉-1新闻综合" tvg-logo="https://zzf.new.tg/data/logos/725b6e6bf092.png" group-title="地方频道",阳泉-1新闻综合
 http://61.134.228.94:8002/rtp/226.0.2.233:9776
 #EXTINF:-1 tvg-name="阳泉-1新闻综合" tvg-logo="https://zzf.new.tg/data/logos/725b6e6bf092.png" group-title="地方频道",阳泉-1新闻综合
 http://flyriven.synology.me:8001/rtp/226.0.2.233:9776
@@ -1403,10 +1261,6 @@ http://flyriven.synology.me:8001/rtp/226.0.2.233:9776
 http://124.165.232.26:8084/rtp/226.0.2.234:9784
 #EXTINF:-1 tvg-name="阳泉-2科教" tvg-logo="https://zzf.new.tg/data/logos/795942c184ce.png" group-title="地方频道",阳泉-2科教
 http://171.125.69.219:9999/rtp/226.0.2.234:9784
-#EXTINF:-1 tvg-name="阳泉-2科教" tvg-logo="https://zzf.new.tg/data/logos/795942c184ce.png" group-title="地方频道",阳泉-2科教
-http://60.223.72.115:8001/rtp/226.0.2.234:9784
-#EXTINF:-1 tvg-name="阳泉-2科教" tvg-logo="https://zzf.new.tg/data/logos/795942c184ce.png" group-title="地方频道",阳泉-2科教
-http://60.223.72.174:8001/rtp/226.0.2.234:9784
 #EXTINF:-1 tvg-name="阳泉-2科教" tvg-logo="https://zzf.new.tg/data/logos/795942c184ce.png" group-title="地方频道",阳泉-2科教
 http://61.134.228.94:8002/rtp/226.0.2.234:9784
 #EXTINF:-1 tvg-name="阳泉-2科教" tvg-logo="https://zzf.new.tg/data/logos/795942c184ce.png" group-title="地方频道",阳泉-2科教
